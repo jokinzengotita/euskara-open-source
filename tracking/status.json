@@ -1,0 +1,1113 @@
+{
+  "schema": 1,
+  "prs": [
+    {
+      "repo": "aavdberg/ha-petkit",
+      "number": 192,
+      "state": "Open",
+      "head": "745eb1f3dc4e8f219fc05135448a69380bbee202",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "aavdberg/ha-petkit",
+      "number": 193,
+      "state": "Open",
+      "head": "328ff17ac246580deb489269d87398f7e7d0c9ee",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "AlexxIT/StreamAssist",
+      "number": 72,
+      "state": "Open",
+      "head": "8884437da62dd7ad79f1448d42623b1122fb6c92",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "AlexxIT/StreamAssist",
+      "number": 73,
+      "state": "Open",
+      "head": "6c20ed436f0c5ac4439cff959c709d46281417a1",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "AlexxIT/WebRTC",
+      "number": 994,
+      "state": "Merged"
+    },
+    {
+      "repo": "AlexxIT/WebRTC",
+      "number": 995,
+      "state": "Merged"
+    },
+    {
+      "repo": "AlexxIT/XiaomiGateway3",
+      "number": 1806,
+      "state": "Open",
+      "head": "c49fbefdb03093644b01ea9a75fb54fdb16d386e",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "AlexxIT/XiaomiGateway3",
+      "number": 1807,
+      "state": "Open",
+      "head": "aeaab0a8bdf13a98ecb444a971afa9ef123c2348",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "AlexxIT/YandexStation",
+      "number": 881,
+      "state": "Open",
+      "head": "bae85dc23b9a77860ec00dbec3a4a7617ede7b81",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "AlexxIT/YandexStation",
+      "number": 882,
+      "state": "Open",
+      "head": "89d90a980e359b556b5801601f87f2bdbc152fec",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Anrolosia/ha-webauthn-mfa",
+      "number": 48,
+      "state": "Merged"
+    },
+    {
+      "repo": "Anrolosia/ha-webauthn-mfa",
+      "number": 49,
+      "state": "Merged"
+    },
+    {
+      "repo": "blakeblackshear/frigate-hass-integration",
+      "number": 1203,
+      "state": "Open",
+      "head": "e459d0911351d99728429b60b95fdbc18e2ab312",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "unknown",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "blakeblackshear/frigate-hass-integration",
+      "number": 1204,
+      "state": "Open",
+      "head": "71a67770fc6d1a8d5ab29d207ec113cc5c5d15cd",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "unknown",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "cesbron-dev/ha-adguard-clients",
+      "number": 5,
+      "state": "Open",
+      "head": "d6e28e0d9769b725d96517b2675b135d8f8d5440",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "cesbron-dev/ha-adguard-clients",
+      "number": 6,
+      "state": "Open",
+      "head": "f4df71ad09ba2cba75ed115b099b7c2ab60a9d33",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Clooos/Bubble-Card",
+      "number": 2748,
+      "state": "Open",
+      "head": "f6681569bb944a287526a56a51ab9bc32b14cf2a",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "domidyon/roborock-vacuum-map-card",
+      "number": 30,
+      "state": "Open",
+      "head": "d28e9c45ba3ff364407536432688455fdac3d4c2",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "exeldro/obs-3d-effect",
+      "number": 26,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-audio-monitor",
+      "number": 117,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-audio-monitor",
+      "number": 118,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-downstream-keyer",
+      "number": 72,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-draw",
+      "number": 44,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-draw",
+      "number": 45,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-move-transition",
+      "number": 297,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-move-transition",
+      "number": 298,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-record-rename",
+      "number": 10,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-record-rename",
+      "number": 11,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-replay-source",
+      "number": 86,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-scene-collection-manager",
+      "number": 20,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-scene-collection-manager",
+      "number": 21,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-scene-notes-dock",
+      "number": 18,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-scene-notes-dock",
+      "number": 19,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-clone",
+      "number": 46,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-clone",
+      "number": 47,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-copy",
+      "number": 25,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-dock",
+      "number": 43,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-dock",
+      "number": 44,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-profiler",
+      "number": 24,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-profiler",
+      "number": 25,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-record",
+      "number": 206,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-record",
+      "number": 207,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-switcher",
+      "number": 27,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-source-switcher",
+      "number": 28,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-transition-table",
+      "number": 36,
+      "state": "Merged"
+    },
+    {
+      "repo": "exeldro/obs-transition-table",
+      "number": 37,
+      "state": "Merged"
+    },
+    {
+      "repo": "fablabnbg/inkscape-silhouette",
+      "number": 425,
+      "state": "Merged"
+    },
+    {
+      "repo": "fablabnbg/inkscape-silhouette",
+      "number": 426,
+      "state": "Merged"
+    },
+    {
+      "repo": "FiniteSingularity/obs-advanced-masks",
+      "number": 118,
+      "state": "Open",
+      "head": "3c40a97da5ae0681275fb96fdfcc2c9476baa262",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-advanced-masks",
+      "number": 119,
+      "state": "Open",
+      "head": "8b69d843aa23b41f5e1293e663c533cc2ebee41d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-composite-blur",
+      "number": 155,
+      "state": "Open",
+      "head": "eb68b9090c7592cc736d398577eb6237c95db2a6",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-composite-blur",
+      "number": 156,
+      "state": "Open",
+      "head": "3b7b3d2eba404d26ba736e1dd215ea884f2eb283",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-retro-effects",
+      "number": 86,
+      "state": "Open",
+      "head": "8d9099b32654830c3376bc1082ec8c1570ee15fe",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-retro-effects",
+      "number": 87,
+      "state": "Open",
+      "head": "8fbe1e2853d79dc5882faef343ebead64426d591",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-stroke-glow-shadow",
+      "number": 87,
+      "state": "Open",
+      "head": "d8e9e9211c2080805212e3a9122290a57e1ce0d6",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FiniteSingularity/obs-stroke-glow-shadow",
+      "number": 88,
+      "state": "Open",
+      "head": "9adc078c648247cb06ff9a29c60401a38c5b99d4",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "FuzzyMistborn/YourDAV",
+      "number": 132,
+      "state": "Merged"
+    },
+    {
+      "repo": "FuzzyMistborn/YourDAV",
+      "number": 133,
+      "state": "Merged"
+    },
+    {
+      "repo": "hiall-fyi/tado_ce",
+      "number": 434,
+      "state": "Closed without merge"
+    },
+    {
+      "repo": "hiall-fyi/tado_ce",
+      "number": 435,
+      "state": "Merged"
+    },
+    {
+      "repo": "hiall-fyi/tado_ce",
+      "number": 437,
+      "state": "Merged"
+    },
+    {
+      "repo": "lissy93/dashy",
+      "number": 2467,
+      "state": "Open",
+      "head": "e440a796d3cfe4778b06c062b5db965cd30a133a",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "unknown",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
+      "repo": "lissy93/dashy",
+      "number": 2468,
+      "state": "Open",
+      "head": "2dcc76f631ee28ab40ee1cc54a48c783e268d9cb",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "unknown",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
+      "repo": "lunarok/ha-circadian-layers",
+      "number": 36,
+      "state": "Open",
+      "head": "586d480192af59308628bb3f5a7dac0a75d717e5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "M-Igashi/mp3rgain",
+      "number": 518,
+      "state": "Merged"
+    },
+    {
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8407,
+      "state": "Closed without merge"
+    },
+    {
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8408,
+      "state": "Closed without merge"
+    },
+    {
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8418,
+      "state": "Open",
+      "head": "9134d41b82392419c6015b5cdaa1d259c3b3c323",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8419,
+      "state": "Closed without merge"
+    },
+    {
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8420,
+      "state": "Open",
+      "head": "87872bf1a7aae1751b8104e3c4c1687cfc4f9981",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "martindell/ha-entity-notes",
+      "number": 59,
+      "state": "Merged"
+    },
+    {
+      "repo": "martindell/ha-entity-notes",
+      "number": 60,
+      "state": "Merged"
+    },
+    {
+      "repo": "MindFreeze/ha-sankey-chart",
+      "number": 413,
+      "state": "Open",
+      "head": "5576b68d8607e2181e6558d93bc4ee2ea3e08e5e",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-13T17:44:43Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "MindFreeze/ha-sankey-chart",
+      "number": 414,
+      "state": "Open",
+      "head": "6af986608abadbad7d0ef2b7c4fb9cf3267fb26e",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-13T17:44:58Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Mintplex-Labs/anything-llm",
+      "number": 7583,
+      "state": "Closed without merge"
+    },
+    {
+      "repo": "Nerivec/zigbee2mqtt-windfront",
+      "number": 743,
+      "state": "Open",
+      "head": "20b94a09195905aabdbabf2b590db71be14ee12d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "netadmindave/ha-proxmox-monitor",
+      "number": 1,
+      "state": "Open",
+      "head": "fe9f29a73bed6a13eef12e577cb54eeaee91106a",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "netadmindave/ha-proxmox-monitor",
+      "number": 2,
+      "state": "Open",
+      "head": "4fd0a7bc04cfc10e822f13cd8238b821896264ec",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "NginxProxyManager/nginx-proxy-manager",
+      "number": 6121,
+      "state": "Open",
+      "head": "f61a5e8333c5af554b95e8fbec8a81ad65a0a3e5",
+      "comments": 2,
+      "review_comments": 2,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 2,
+      "review_latest": "2026-12-11T09:52:51Z",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "norihiro/obs-text-pthread",
+      "number": 74,
+      "state": "Open",
+      "head": "90eb4aa713db81ba412d17195b850f21199023d4",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "norihiro/obs-text-pthread",
+      "number": 75,
+      "state": "Open",
+      "head": "11c9fda284934a26fced43e6bfbdebb635aed5e8",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Pouzor/homelable-hacs",
+      "number": 144,
+      "state": "Open",
+      "head": "8d0c16ed365c72e674b8d7e6b2e1da14d56508fa",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Pouzor/homelable-hacs",
+      "number": 145,
+      "state": "Open",
+      "head": "4af1ba5c655290ac276b045a1441eeb71d98e626",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "psincraian/precios-tur-homeassistant",
+      "number": 65,
+      "state": "Open",
+      "head": "c5c14a03597bb749ad72fff1f994df53729ecb97",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "psincraian/precios-tur-homeassistant",
+      "number": 66,
+      "state": "Open",
+      "head": "2dad899479d8570094eeb5259c7b489c61121f1b",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "raetha/ha-dockhand",
+      "number": 138,
+      "state": "Open",
+      "head": "9d9ec943e2659683d12532c650917c7dc0074fe0",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "roquerodrigo/ha-xiaomi-vacuum",
+      "number": 222,
+      "state": "Open",
+      "head": "c8c1b3364e898751b5bba3117a415470b10a2b87",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "royshil/obs-localvocal",
+      "number": 342,
+      "state": "Open",
+      "head": "33c9bd42e7f18e4b9e428625712f431ff4eb1223",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "royshil/obs-localvocal",
+      "number": 343,
+      "state": "Open",
+      "head": "fd590905fb881d3e929478680b476917a2bb66bc",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "siku2/hass-dingz",
+      "number": 103,
+      "state": "Open",
+      "head": "501540a038ff339e8a10e5fdc9062f1d65bfd4b4",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "siku2/hass-dingz",
+      "number": 104,
+      "state": "Open",
+      "head": "2fe0092ecab63f7dba93ab515b600b89ce38c63d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "stefgo/ha-crowdsec-integration",
+      "number": 43,
+      "state": "Merged"
+    },
+    {
+      "repo": "stefgo/ha-crowdsec-integration",
+      "number": 44,
+      "state": "Merged"
+    },
+    {
+      "repo": "tailgatelabs/ha-kuma-push",
+      "number": 4,
+      "state": "Open",
+      "head": "70f1592993b23a224a581a5bae5275c22e6658ff",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "tailgatelabs/ha-kuma-push",
+      "number": 5,
+      "state": "Open",
+      "head": "50ce062d51d45c909cf92f79d230467180e276cd",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "timmaurice/lovelace-rss-accordion",
+      "number": 94,
+      "state": "Merged"
+    },
+    {
+      "repo": "timmaurice/lovelace-rss-accordion",
+      "number": 95,
+      "state": "Merged"
+    },
+    {
+      "repo": "univrsal/input-overlay",
+      "number": 561,
+      "state": "Merged"
+    },
+    {
+      "repo": "univrsal/input-overlay",
+      "number": 562,
+      "state": "Merged"
+    },
+    {
+      "repo": "univrsal/tuna",
+      "number": 252,
+      "state": "Merged"
+    },
+    {
+      "repo": "univrsal/tuna",
+      "number": 253,
+      "state": "Merged"
+    },
+    {
+      "repo": "uvejota/homeassistant-edata",
+      "number": 374,
+      "state": "Open",
+      "head": "751330b313f95a1724f2a7dd8f05fad05bb7a0a5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "uvejota/homeassistant-edata",
+      "number": 375,
+      "state": "Open",
+      "head": "4ad4ef891c26e5753c2b507dd1aa27cf0673f1c2",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "vemboy200/ha-ecovacs-winbot",
+      "number": 15,
+      "state": "Merged"
+    },
+    {
+      "repo": "vemboy200/ha-ecovacs-winbot",
+      "number": 16,
+      "state": "Merged"
+    },
+    {
+      "repo": "willsanderson/Hemma",
+      "number": 115,
+      "state": "Open",
+      "head": "a9a39b02b53ec0f9946a6728a328b3c45c43cf2c",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "willsanderson/Hemma",
+      "number": 116,
+      "state": "Open",
+      "head": "9ab255609e2ab9a93111b4c13436c5702dc19bfc",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "wittypluck/ha-unifi-network",
+      "number": 22,
+      "state": "Merged"
+    },
+    {
+      "repo": "wittypluck/ha-unifi-network",
+      "number": 23,
+      "state": "Merged"
+    }
+  ]
+}
