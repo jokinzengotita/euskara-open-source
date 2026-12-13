@@ -1,0 +1,19 @@
+:root {
+  --eu-oss-green: #0F6B4D;
+  --eu-oss-coral: #E84D4A;
+  --eu-oss-paper: #F9F8F4;
+  --eu-oss-charcoal: #1F2933;
+  --eu-oss-gray: #CBD5DB;
+  --eu-oss-font: Inter, "Source Sans 3", "Noto Sans", system-ui, sans-serif;
+  --eu-oss-mono: "JetBrains Mono", "Source Code Pro", "Noto Sans Mono", monospace;
+  --eu-oss-bg: var(--eu-oss-paper);
+  --eu-oss-text: var(--eu-oss-charcoal);
+  --eu-oss-link: var(--eu-oss-green);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --eu-oss-bg: var(--eu-oss-charcoal);
+    --eu-oss-text: var(--eu-oss-paper);
+    --eu-oss-link: var(--eu-oss-paper);
+  }
+}
