@@ -30,6 +30,8 @@ Adapted from the project's batch 6 working glossary. Entries are provisional gui
 - Evita neologismos inventados: si existe préstamo técnico consolidado (kluster, nodo, tokena, script, snapshot…) úsalo.
 
 ## 2. Integridad (obligatoria)
+
+`QUALITY.md` defines the canonical technical acceptance checks. The following are practical translation examples; upstream format rules take precedence.
 - Copia exactos: `{placeholders}` (todas sus repeticiones), `código entre comillas invertidas`, URLs, rutas (`/nodes`, `…/api/push/TOKEN`), comandos (`cscli …`), etiquetas HTML, `**negritas**`, saltos de línea `\n` (mismo número), espacios iniciales/finales, unidades, nombres de productos/protocolos.
 - El contenido de las comillas invertidas no se traduce (excepción: fórmula de la guía de Circadian, ver su sección).
 - No añadas ni quites frases ni información. No modifiques el inglés ni el castellano existente fuera del alcance expresamente aprobado.

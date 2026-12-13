@@ -9,7 +9,10 @@ The goal is useful, maintainable localization, not a particular number of pull r
 | Project coordinator (Jokin) | Selects and approves the scope, personally reviews translations, resolves wording decisions, authorizes publication, and responds to maintainers. |
 | Drafting agent (normally Claude) | Produces a complete draft from a pinned source catalog using the working glossary and project-specific context. |
 | Review agent (normally ChatGPT) | Independently compares the draft with the source, identifies semantic and technical problems, records corrections and prepares validation. This is AI-assisted review, not a second human review. |
+| Technical review agent (normally Copilot) | Focused read-only review of catalogs, registration, evidence and small code changes when useful; does not replace linguistic review or run tests in the read-only profile. |
 | Validation tools | Check catalog integrity, preserve exact candidate hashes, and run relevant upstream tests against the baseline and proposed changes. |
+
+Roles are defined by responsibilities rather than model names. A replacement must meet the same evidence, permission and quality requirements. Avoid redundant reviews; escalate difficult technical issues to Codex or another suitable reviewer. Reports to Jokin are normally in Spanish; upstream PR text follows the upstream language convention.
 
 These roles describe the established workflow; they do not imply that either model has been fine-tuned for Basque, or that every historical contribution has the same evidence or test coverage.
 
@@ -26,4 +29,4 @@ These roles describe the established workflow; they do not imply that either mod
 
 ## Evidence
 
-Keep source snapshots, translation versions, review notes, approved file hashes, relevant logs and links locally. Publish only material safe to share and permitted by upstream licenses; do not expose credentials, local paths, private Home Assistant configuration, unrelated personal data or raw diagnostics.
+Keep source snapshots, translation versions, review notes, approved file hashes, relevant logs and links locally. Follow the evidence manifest and coverage requirements in `QUALITY.md`. Publish only material safe to share and permitted by upstream licenses; do not expose credentials, local paths, private Home Assistant configuration, unrelated personal data or raw diagnostics.
