@@ -1,0 +1,11 @@
+# Automated contribution tracking
+
+The public register (`CONTRIBUTIONS.md`) is the explicit allowlist. Add links to approved, published localization PRs there; never import all account activity automatically. The tracker checks that each PR belongs to the project coordinator and a public upstream repository, and rejects duplicates and OpenGym entries. It records GitHub-confirmed merge states separately from open and closed-without-merge states. It does not certify external program eligibility.
+
+The scheduled workflow runs at minute 17 of each hour (UTC), on a best-effort basis, and can also be started manually in Actions. GitHub may delay or disable schedules; check the Actions page for actual executions. Public standard runners and the built-in repository token are used, not AI services or a personal access token. No upstream writes are made. Automated commits are attributed to the Actions bot, not the coordinator's personal SSH signature.
+
+`tracking/status.json` contains public metadata only. For open PRs it tracks comment counts, review counts and latest review time, current changes-requested reviews, mergeability, head SHA and observed CI signals. CI flags can coexist and are not a certification of required checks. Missing signals are not successes. Comment edits that do not change counts may not be detected; read the actual upstream conversation before responding. No private logs, comment bodies, or credentials are published.
+
+The workflow publishes only changed register or status data. A mandatory PR lookup failure stops the refresh before publication. Missing optional review or CI signals are marked unknown. The Actions run summary lists changes and issues needing inspection; there are no automatic external replies, merges, push notifications, or new upstream contributions. If GitHub's scoped token cannot read external public resources, inspect the run and revise the authentication approach explicitly rather than adding a broad token by default.
+
+Local unit tests: `python3 -B -m unittest discover -s scripts -p 'test_track_contributions.py'`. For a live manual check, run the workflow in GitHub Actions. A local live script execution needs a GitHub read token in the environment and changes local register/status files; it never pushes by itself.
