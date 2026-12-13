@@ -1,6 +1,6 @@
 # Methodology
 
-The goal is useful, maintainable localization, not a particular number of pull requests. The upstream project decides whether a contribution belongs in its codebase.
+The goal is useful, maintainable localization. The upstream project decides whether a contribution belongs in its codebase.
 
 ## Roles and responsibilities
 
