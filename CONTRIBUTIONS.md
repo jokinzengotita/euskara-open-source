@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-14** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 53 |
-| Open | 49 |
+| Merged | 54 |
+| Open | 48 |
 | Closed without merge | 7 |
 | Total | 109 |
 
@@ -40,6 +40,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
+| [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
 | [univrsal/input-overlay](https://github.com/univrsal/input-overlay) | [#561](https://github.com/univrsal/input-overlay/pull/561), [#562](https://github.com/univrsal/input-overlay/pull/562) |
@@ -74,7 +75,6 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
 | [psincraian/precios-tur-homeassistant](https://github.com/psincraian/precios-tur-homeassistant) | [#65](https://github.com/psincraian/precios-tur-homeassistant/pull/65), [#66](https://github.com/psincraian/precios-tur-homeassistant/pull/66) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
-| [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
 | [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) | [#342](https://github.com/royshil/obs-localvocal/pull/342), [#343](https://github.com/royshil/obs-localvocal/pull/343) |
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
