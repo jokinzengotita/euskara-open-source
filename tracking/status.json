@@ -156,7 +156,7 @@
       "head": "e459d0911351d99728429b60b95fdbc18e2ab312",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -172,7 +172,7 @@
       "head": "71a67770fc6d1a8d5ab29d207ec113cc5c5d15cd",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -233,7 +233,7 @@
       "repo": "domidyon/roborock-vacuum-map-card",
       "number": 30,
       "state": "Open",
-      "head": "d28e9c45ba3ff364407536432688455fdac3d4c2",
+      "head": "fda15d075d7853950a0d4b385daf2f01a852c7a6",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -242,7 +242,7 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "success"
       ]
     },
     {
@@ -555,7 +555,7 @@
       "head": "e440a796d3cfe4778b06c062b5db965cd30a133a",
       "comments": 1,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -572,7 +572,7 @@
       "head": "2dcc76f631ee28ab40ee1cc54a48c783e268d9cb",
       "comments": 1,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -766,7 +766,7 @@
       "number": 74,
       "state": "Open",
       "head": "90eb4aa713db81ba412d17195b850f21199023d4",
-      "comments": 0,
+      "comments": 1,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
@@ -783,11 +783,11 @@
       "state": "Open",
       "head": "11c9fda284934a26fced43e6bfbdebb635aed5e8",
       "comments": 0,
-      "review_comments": 0,
+      "review_comments": 1,
       "mergeability": "mergeable",
       "draft": false,
-      "reviews": 0,
-      "review_latest": "",
+      "reviews": 1,
+      "review_latest": "2026-12-14T09:05:09Z",
       "changes_requested": 0,
       "ci": [
         "action_required"
@@ -864,7 +864,7 @@
       "head": "9d9ec943e2659683d12532c650917c7dc0074fe0",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1070,34 +1070,12 @@
     {
       "repo": "willsanderson/Hemma",
       "number": 115,
-      "state": "Open",
-      "head": "a9a39b02b53ec0f9946a6728a328b3c45c43cf2c",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Closed without merge"
     },
     {
       "repo": "willsanderson/Hemma",
       "number": 116,
-      "state": "Open",
-      "head": "9ab255609e2ab9a93111b4c13436c5702dc19bfc",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Closed without merge"
     },
     {
       "repo": "wittypluck/ha-unifi-network",

@@ -1,12 +1,12 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-13** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-14** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
 | Merged | 53 |
-| Open | 51 |
-| Closed without merge | 5 |
+| Open | 49 |
+| Closed without merge | 7 |
 | Total | 109 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
@@ -79,7 +79,6 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
-| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
 
 ## Closed without merge
 
@@ -88,3 +87,4 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#434](https://github.com/hiall-fyi/tado_ce/pull/434) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
+| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
