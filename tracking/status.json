@@ -232,18 +232,7 @@
     {
       "repo": "domidyon/roborock-vacuum-map-card",
       "number": 30,
-      "state": "Open",
-      "head": "fda15d075d7853950a0d4b385daf2f01a852c7a6",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "exeldro/obs-3d-effect",
@@ -551,36 +540,12 @@
     {
       "repo": "lissy93/dashy",
       "number": 2467,
-      "state": "Open",
-      "head": "e440a796d3cfe4778b06c062b5db965cd30a133a",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "unknown",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "neutral_or_skipped",
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "lissy93/dashy",
       "number": 2468,
-      "state": "Open",
-      "head": "2dcc76f631ee28ab40ee1cc54a48c783e268d9cb",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "unknown",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "neutral_or_skipped",
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "lunarok/ha-circadian-layers",
@@ -626,7 +591,8 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "failure",
+        "success"
       ]
     },
     {
@@ -647,7 +613,8 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "failure",
+        "success"
       ]
     },
     {

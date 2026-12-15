@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-14** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-15** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 54 |
-| Open | 48 |
+| Merged | 57 |
+| Open | 45 |
 | Closed without merge | 7 |
 | Total | 109 |
 
@@ -19,6 +19,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 |---|---|
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
+| [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
 | [exeldro/obs-3d-effect](https://github.com/exeldro/obs-3d-effect) | [#26](https://github.com/exeldro/obs-3d-effect/pull/26) |
 | [exeldro/obs-audio-monitor](https://github.com/exeldro/obs-audio-monitor) | [#117](https://github.com/exeldro/obs-audio-monitor/pull/117), [#118](https://github.com/exeldro/obs-audio-monitor/pull/118) |
 | [exeldro/obs-downstream-keyer](https://github.com/exeldro/obs-downstream-keyer) | [#72](https://github.com/exeldro/obs-downstream-keyer/pull/72) |
@@ -38,6 +39,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [fablabnbg/inkscape-silhouette](https://github.com/fablabnbg/inkscape-silhouette) | [#425](https://github.com/fablabnbg/inkscape-silhouette/pull/425), [#426](https://github.com/fablabnbg/inkscape-silhouette/pull/426) |
 | [FuzzyMistborn/YourDAV](https://github.com/FuzzyMistborn/YourDAV) | [#132](https://github.com/FuzzyMistborn/YourDAV/pull/132), [#133](https://github.com/FuzzyMistborn/YourDAV/pull/133) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
@@ -59,12 +61,10 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
-| [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418), [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
