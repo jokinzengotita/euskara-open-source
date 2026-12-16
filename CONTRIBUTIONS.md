@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-15** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-16** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 57 |
-| Open | 45 |
+| Merged | 59 |
+| Open | 43 |
 | Closed without merge | 7 |
 | Total | 109 |
 
@@ -17,6 +17,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 
 | Repository | Pull requests |
 |---|---|
+| [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
 | [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
@@ -54,7 +55,6 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 
 | Repository | Pull requests |
 |---|---|
-| [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |

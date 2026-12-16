@@ -4,34 +4,12 @@
     {
       "repo": "aavdberg/ha-petkit",
       "number": 192,
-      "state": "Open",
-      "head": "745eb1f3dc4e8f219fc05135448a69380bbee202",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "aavdberg/ha-petkit",
       "number": 193,
-      "state": "Open",
-      "head": "328ff17ac246580deb489269d87398f7e7d0c9ee",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "AlexxIT/StreamAssist",
@@ -156,7 +134,7 @@
       "head": "e459d0911351d99728429b60b95fdbc18e2ab312",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -172,7 +150,7 @@
       "head": "71a67770fc6d1a8d5ab29d207ec113cc5c5d15cd",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -554,7 +532,7 @@
       "head": "586d480192af59308628bb3f5a7dac0a75d717e5",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -585,11 +563,11 @@
       "head": "9134d41b82392419c6015b5cdaa1d259c3b3c323",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
+      "reviews": 1,
+      "review_latest": "2026-12-15T17:06:47Z",
+      "changes_requested": 1,
       "ci": [
         "failure",
         "success"
@@ -607,7 +585,7 @@
       "head": "87872bf1a7aae1751b8104e3c4c1687cfc4f9981",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
