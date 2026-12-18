@@ -532,7 +532,7 @@
       "head": "586d480192af59308628bb3f5a7dac0a75d717e5",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "conflict",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -559,18 +559,7 @@
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
       "number": 8418,
-      "state": "Open",
-      "head": "ef37907f07e67a8d4bdfc9fe7fb0bf75383e755e",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 2,
-      "review_latest": "2026-12-17T22:23:54Z",
-      "changes_requested": 0,
-      "ci": [
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
@@ -584,7 +573,7 @@
       "head": "75d73be020f2ed2fd7616c726435899a8f598a65",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -808,7 +797,7 @@
       "head": "f776e375b7d3d22f6541f92a886bd19b9567aa1a",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",

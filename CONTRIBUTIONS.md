@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-16** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-18** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 59 |
-| Open | 43 |
+| Merged | 60 |
+| Open | 42 |
 | Closed without merge | 7 |
 | Total | 109 |
 
@@ -42,6 +42,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
+| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
@@ -66,7 +67,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
-| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418), [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
+| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
