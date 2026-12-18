@@ -532,7 +532,7 @@
       "head": "586d480192af59308628bb3f5a7dac0a75d717e5",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "conflict",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -793,18 +793,7 @@
     {
       "repo": "raetha/ha-dockhand",
       "number": 138,
-      "state": "Open",
-      "head": "f776e375b7d3d22f6541f92a886bd19b9567aa1a",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "unknown",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "roquerodrigo/ha-xiaomi-vacuum",
