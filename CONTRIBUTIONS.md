@@ -127,3 +127,8 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 - https://github.com/NicoIIT/ha-ble-adv/pull/398
 - https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636
 - https://github.com/adelmonte/victoria-launcher/pull/244
+
+## Newly registered localization PRs (awaiting next status refresh)
+
+- https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323
+- https://github.com/AlexxIT/SonoffLAN/pull/1969
