@@ -121,3 +121,9 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
+
+## Newly registered localization PRs (awaiting next status refresh)
+
+- https://github.com/NicoIIT/ha-ble-adv/pull/398
+- https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636
+- https://github.com/adelmonte/victoria-launcher/pull/244
