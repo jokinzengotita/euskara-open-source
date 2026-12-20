@@ -4,10 +4,10 @@ Status snapshot updated on **2026-12-20** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 85 |
-| Open | 65 |
+| Merged | 87 |
+| Open | 68 |
 | Closed without merge | 7 |
-| Total | 157 |
+| Total | 162 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -18,6 +18,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | Repository | Pull requests |
 |---|---|
 | [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
+| [adelmonte/victoria-launcher](https://github.com/adelmonte/victoria-launcher) | [#244](https://github.com/adelmonte/victoria-launcher/pull/244) |
 | [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
@@ -53,6 +54,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [mayerwin/HA-Merge-Sensor-History](https://github.com/mayerwin/HA-Merge-Sensor-History) | [#32](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32), [#33](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33) |
+| [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
 | [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
 | [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) | [#948](https://github.com/pkissling/clock-weather-card/pull/948) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
@@ -75,7 +77,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | Repository | Pull requests |
 |---|---|
 | [absent42/Aqara-Advanced-Lighting](https://github.com/absent42/Aqara-Advanced-Lighting) | [#125](https://github.com/absent42/Aqara-Advanced-Lighting/pull/125), [#126](https://github.com/absent42/Aqara-Advanced-Lighting/pull/126) |
-| [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964) |
+| [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
@@ -92,6 +94,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
 | [jlvcm/ha-actualbudget](https://github.com/jlvcm/ha-actualbudget) | [#71](https://github.com/jlvcm/ha-actualbudget/pull/71), [#72](https://github.com/jlvcm/ha-actualbudget/pull/72) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
+| [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
@@ -101,6 +104,7 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
+| [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) | [#398](https://github.com/NicoIIT/ha-ble-adv/pull/398) |
 | [nimroddolev/chime_tts](https://github.com/nimroddolev/chime_tts) | [#384](https://github.com/nimroddolev/chime_tts/pull/384) |
 | [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
@@ -121,14 +125,3 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
-
-## Newly registered localization PRs (awaiting next status refresh)
-
-- https://github.com/NicoIIT/ha-ble-adv/pull/398
-- https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636
-- https://github.com/adelmonte/victoria-launcher/pull/244
-
-## Newly registered localization PRs (awaiting next status refresh)
-
-- https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323
-- https://github.com/AlexxIT/SonoffLAN/pull/1969

@@ -44,6 +44,11 @@
       ]
     },
     {
+      "repo": "adelmonte/victoria-launcher",
+      "number": 244,
+      "state": "Merged"
+    },
+    {
       "repo": "alexpfau/calendar-card-pro",
       "number": 1374,
       "state": "Merged"
@@ -53,6 +58,22 @@
       "number": 1964,
       "state": "Open",
       "head": "a3d24c14eb44ac8380ef74031f50ba9e4e142110",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "AlexxIT/SonoffLAN",
+      "number": 1969,
+      "state": "Open",
+      "head": "5af2169705e9afe35ea564a858e5c12b0b9a344c",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -761,13 +782,30 @@
       "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
         "action_required"
+      ]
+    },
+    {
+      "repo": "KartoffelToby/better-thermostat-ui-card",
+      "number": 323,
+      "state": "Open",
+      "head": "5cb9d453c5078dbef049245b843aafdcb177d2b5",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-20T17:53:40Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
       ]
     },
     {
@@ -971,6 +1009,11 @@
       ]
     },
     {
+      "repo": "moralmunky/Home-Assistant-Mail-And-Packages",
+      "number": 1636,
+      "state": "Merged"
+    },
+    {
       "repo": "natekspencer/ha-bedjet",
       "number": 85,
       "state": "Open",
@@ -1077,6 +1120,22 @@
       "changes_requested": 0,
       "ci": [
         "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "NicoIIT/ha-ble-adv",
+      "number": 398,
+      "state": "Open",
+      "head": "cb623670190ad12b77d7aec307b94d642beb7dc7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
