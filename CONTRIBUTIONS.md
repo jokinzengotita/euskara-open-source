@@ -5,13 +5,13 @@ Status snapshot updated on **2026-12-20** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 87 |
-| Open | 68 |
+| Open | 87 |
 | Closed without merge | 7 |
-| Total | 162 |
+| Total | 181 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
-The register is the explicit tracking allowlist. Add new localization PR links here after publication; unrelated activity is never imported automatically.
+The register retains previously tracked PRs and automatically adds public Basque or Spanish localization PRs identified by their titles or locale-only changed resources. Ambiguous changes are reported for inspection; unrelated activity is excluded.
 
 ## Merged
 
@@ -83,9 +83,13 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
 | [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | [#338](https://github.com/builtbybel/FluentCleaner/pull/338) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
+| [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |
 | [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
+| [Cyrelion/unifi-network-monitor](https://github.com/Cyrelion/unifi-network-monitor) | [#8](https://github.com/Cyrelion/unifi-network-monitor/pull/8), [#9](https://github.com/Cyrelion/unifi-network-monitor/pull/9) |
+| [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
@@ -94,8 +98,10 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
 | [jlvcm/ha-actualbudget](https://github.com/jlvcm/ha-actualbudget) | [#71](https://github.com/jlvcm/ha-actualbudget/pull/71), [#72](https://github.com/jlvcm/ha-actualbudget/pull/72) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
+| [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
+| [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
@@ -105,17 +111,22 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
 | [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) | [#398](https://github.com/NicoIIT/ha-ble-adv/pull/398) |
+| [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) | [#1542](https://github.com/nielsfaber/alarmo/pull/1542) |
 | [nimroddolev/chime_tts](https://github.com/nimroddolev/chime_tts) | [#384](https://github.com/nimroddolev/chime_tts/pull/384) |
 | [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
+| [olli-dot-dev/ha-automation-monitor](https://github.com/olli-dot-dev/ha-automation-monitor) | [#8](https://github.com/olli-dot-dev/ha-automation-monitor/pull/8) |
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
 | [psincraian/precios-tur-homeassistant](https://github.com/psincraian/precios-tur-homeassistant) | [#65](https://github.com/psincraian/precios-tur-homeassistant/pull/65), [#66](https://github.com/psincraian/precios-tur-homeassistant/pull/66) |
 | [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) | [#342](https://github.com/royshil/obs-localvocal/pull/342), [#343](https://github.com/royshil/obs-localvocal/pull/343) |
+| [schadom/ha-security-monitor](https://github.com/schadom/ha-security-monitor) | [#22](https://github.com/schadom/ha-security-monitor/pull/22), [#23](https://github.com/schadom/ha-security-monitor/pull/23) |
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
+| [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
+| [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |
 
 ## Closed without merge
 

@@ -250,6 +250,22 @@
       ]
     },
     {
+      "repo": "builtbybel/FluentCleaner",
+      "number": 338,
+      "state": "Open",
+      "head": "c355b59d739544b0eb38c4804514b2b956d5bbb5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
       "repo": "cesbron-dev/ha-adguard-clients",
       "number": 5,
       "state": "Open",
@@ -286,6 +302,38 @@
       "number": 2748,
       "state": "Open",
       "head": "f6681569bb944a287526a56a51ab9bc32b14cf2a",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "crandler/CoverAutomatic",
+      "number": 12,
+      "state": "Open",
+      "head": "d4ca9ffa8d1f2d44a4f6fd45c39957062eb5b7de",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "crandler/CoverAutomatic",
+      "number": 13,
+      "state": "Open",
+      "head": "84fe24619dfe573a77f96905e22637f2c610c076",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -345,6 +393,70 @@
       "repo": "custom-components/remote_homeassistant",
       "number": 451,
       "state": "Merged"
+    },
+    {
+      "repo": "Cyrelion/unifi-network-monitor",
+      "number": 8,
+      "state": "Open",
+      "head": "746384f368fce3f470c31fbc85967baf5ff4fe2f",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Cyrelion/unifi-network-monitor",
+      "number": 9,
+      "state": "Open",
+      "head": "f1591c627dd99e53a2df64afb9dc89549dc82d64",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Danm72/home-assistant-automation-suggestions",
+      "number": 24,
+      "state": "Open",
+      "head": "ce741c0d1920538cf247695784d2622f68c777b5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "Danm72/home-assistant-automation-suggestions",
+      "number": 25,
+      "state": "Open",
+      "head": "c8fe1a350efa790fb2234b7e66097d17900dd3f7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
     },
     {
       "repo": "domidyon/roborock-vacuum-map-card",
@@ -792,6 +904,38 @@
       ]
     },
     {
+      "repo": "jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration",
+      "number": 1,
+      "state": "Open",
+      "head": "a09d4a3764a0df671c2bf08c56aaf2cb86ed6b5f",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration",
+      "number": 2,
+      "state": "Open",
+      "head": "0eb6b934f6a54a45f86e19d1acac5ab34f29992a",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "KartoffelToby/better-thermostat-ui-card",
       "number": 323,
       "state": "Open",
@@ -840,6 +984,38 @@
       "ci": [
         "action_required",
         "success"
+      ]
+    },
+    {
+      "repo": "kvj/hass_openwrt",
+      "number": 54,
+      "state": "Open",
+      "head": "6259cfc024183404ecf0c06dc7100aaf677b8e3c",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "kvj/hass_openwrt",
+      "number": 55,
+      "state": "Open",
+      "head": "0c5643da6c08e1a32954e78d126c0d06d9410dd8",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
       ]
     },
     {
@@ -1139,6 +1315,22 @@
       ]
     },
     {
+      "repo": "nielsfaber/alarmo",
+      "number": 1542,
+      "state": "Open",
+      "head": "5425d28baef67360939cc95548ecb70ebe36bb64",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "nimroddolev/chime_tts",
       "number": 384,
       "state": "Open",
@@ -1191,6 +1383,22 @@
       "number": 139,
       "state": "Open",
       "head": "31149815ccce9c7f40e54089133bdb42213221e7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "olli-dot-dev/ha-automation-monitor",
+      "number": 8,
+      "state": "Open",
+      "head": "93cdab280e540278d086b8d20c1c651807b09f66",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1324,6 +1532,38 @@
       ]
     },
     {
+      "repo": "schadom/ha-security-monitor",
+      "number": 22,
+      "state": "Open",
+      "head": "b1efb0b5ed2b89186efff4de8cd5e5b2c8ac1519",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "schadom/ha-security-monitor",
+      "number": 23,
+      "state": "Open",
+      "head": "f0b0ff911041a7b540929b1f8597dd973d3f5278",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "Shaffer-Softworks/hyperhdr-ha",
       "number": 145,
       "state": "Merged"
@@ -1440,6 +1680,38 @@
       ]
     },
     {
+      "repo": "thomasloven/hass-browser_mod",
+      "number": 1447,
+      "state": "Open",
+      "head": "70d1dfc1f94f96f74f5b05fc79e49ec963699644",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "thomasloven/hass-browser_mod",
+      "number": 1448,
+      "state": "Open",
+      "head": "55c74ae4946cb1a95c72f52504778c69b2e1d1b5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "timmaurice/lovelace-rss-accordion",
       "number": 94,
       "state": "Merged"
@@ -1530,6 +1802,40 @@
       "changes_requested": 0,
       "ci": [
         "action_required"
+      ]
+    },
+    {
+      "repo": "vakhariaheet/backrest-hacs",
+      "number": 6,
+      "state": "Open",
+      "head": "a30fa672cba5b664783c8d75c41617b0c953bca7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "vakhariaheet/backrest-hacs",
+      "number": 7,
+      "state": "Open",
+      "head": "6ab8248e692a3a85a94e17941c3b4bffb1cf3584",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
       ]
     },
     {
