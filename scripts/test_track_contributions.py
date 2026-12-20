@@ -1,5 +1,5 @@
 import unittest
-from track_contributions import allowlist, render, ci_state, latest, inspect, summarize
+from track_contributions import allowlist, render, ci_state, latest, inspect, summarize, discovery_candidates
 
 
 class TrackerTests(unittest.TestCase):
@@ -15,6 +15,15 @@ class TrackerTests(unittest.TestCase):
         self.assertEqual(allowlist(md), [('Foo/Bar', 1), ('Foo/Bar', 2)])
         self.assertIn('| Merged | 1 |', md)
         self.assertIn('| Closed without merge | 0 |', md)
+
+    def test_discovery(self):
+        def pr(repo, n, title, author='jokinzengotita'):
+            return {'html_url': f'https://github.com/{repo}/pull/{n}', 'title': title, 'user': {'login': author}}
+        items = [pr('Foo/Bar', 1, 'Basque translation'), pr('Foo/Bar', 2, 'Spanish translation'),
+                 pr('foo/bar', 2, 'Spanish translation'), pr('Foo/Bar', 3, 'Fix crash'),
+                 pr('Foo/OpenGym', 4, 'Basque translation'), pr('jokinzengotita/test', 5, 'Basque translation'),
+                 pr('Foo/Bar', 6, 'Basque translation', 'other')]
+        self.assertEqual(discovery_candidates(items, [('Foo/Bar', 1)]), [('foo/bar', 2)])
 
     def test_ci(self):
         self.assertEqual(ci_state([], [], []), ['no_checks_reported'])

@@ -8,6 +8,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -184,6 +185,53 @@ def summarize(rows, previous):
     return '\n'.join(lines) + '\n'
 
 
+
+def discovery_candidates(items, refs):
+    approved = {(repo.lower(), n) for repo, n in refs}
+    found = set()
+    for item in items:
+        match = PR_RE.fullmatch(item.get('html_url', ''))
+        if not match or (item.get('user') or {}).get('login', '').lower() != OWNER:
+            continue
+        repo, n = match.group(1), int(match.group(2))
+        if (repo.lower(), n) in approved or 'opengym' in repo.lower() or repo.lower().startswith(OWNER + '/'):
+            continue
+        if not re.search(r'\b(translation[s]?|locali[sz]ation|basque|spanish|euskara|i18n|l10n)\b', item.get('title', ''), re.I):
+            continue
+        found.add((repo.lower(), n))
+    return sorted(found)
+
+
+def discover(refs):
+    # Unauthenticated search is deliberately restricted to public results.
+    since = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=90)).isoformat()
+    items = []
+    for page in range(1, 11):
+        query = urllib.parse.urlencode({'q': f'is:pr author:{OWNER} created:>={since}', 'per_page': 100, 'page': page})
+        request = urllib.request.Request(API + '/search/issues?' + query, headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'EU-OSS-tracker'})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+            more = 'rel="next"' in response.headers.get('Link', '')
+        if data['incomplete_results'] or data['total_count'] > 1000:
+            raise ValueError('Incomplete discovery search')
+        items.extend(data['items'])
+        if not more:
+            if len(items) != data['total_count']:
+                raise ValueError('Discovery count changed during pagination')
+            return discovery_candidates(items, refs)
+    raise ValueError('Discovery pagination limit exceeded')
+
+
+def discovery_summary(refs):
+    try:
+        missing = discover(refs)
+    except (OSError, ValueError, KeyError):
+        return '\n### Unregistered PR discovery\n\nDiscovery unavailable; manual registration still required.\n'
+    lines = ['\n### Unregistered PR discovery', '', f'{len(missing)} potential localization PRs require explicit registration (last 90 days).']
+    lines.extend(f'- [{repo}#{n}](https://github.com/{repo}/pull/{n})' for repo, n in missing)
+    return '\n'.join(lines) + '\n'
+
+
 def main():
     md = REGISTER.read_text(encoding='utf-8')
     refs = allowlist(md)
@@ -204,7 +252,7 @@ def main():
     if not STATUS.exists() or STATUS.read_text(encoding='utf-8') != status:
         STATUS.parent.mkdir(exist_ok=True)
         STATUS.write_text(status, encoding='utf-8')
-    summary = summarize(rows, previous)
+    summary = summarize(rows, previous) + discovery_summary(refs)
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
             f.write(summary)
