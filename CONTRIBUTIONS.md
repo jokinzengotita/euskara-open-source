@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-20** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 87 |
-| Open | 87 |
+| Merged | 91 |
+| Open | 83 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -55,6 +55,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [mayerwin/HA-Merge-Sensor-History](https://github.com/mayerwin/HA-Merge-Sensor-History) | [#32](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32), [#33](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33) |
 | [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
+| [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
 | [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) | [#948](https://github.com/pkissling/clock-weather-card/pull/948) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
@@ -63,6 +64,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [Shaffer-Softworks/hyperhdr-ha](https://github.com/Shaffer-Softworks/hyperhdr-ha) | [#145](https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/145) |
 | [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) | [#235](https://github.com/slashback100/presence_simulation/pull/235) |
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
+| [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
 | [tronikos/nest_legacy](https://github.com/tronikos/nest_legacy) | [#124](https://github.com/tronikos/nest_legacy/pull/124), [#125](https://github.com/tronikos/nest_legacy/pull/125) |
 | [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) | [#192](https://github.com/twrecked/hass-virtual/pull/192) |
@@ -106,7 +108,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [mjcumming/wiim](https://github.com/mjcumming/wiim) | [#347](https://github.com/mjcumming/wiim/pull/347), [#348](https://github.com/mjcumming/wiim/pull/348) |
-| [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
@@ -123,7 +124,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
-| [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 | [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |

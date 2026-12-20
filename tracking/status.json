@@ -878,7 +878,7 @@
       "head": "2b8cf50da863740b41a091b98faedac4c96b7ab1",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -894,7 +894,7 @@
       "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1192,37 +1192,12 @@
     {
       "repo": "natekspencer/ha-bedjet",
       "number": 85,
-      "state": "Open",
-      "head": "b9600e15a81e44fb6e3db7f4f8ac637a34026a83",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required",
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "natekspencer/ha-bedjet",
       "number": 86,
-      "state": "Open",
-      "head": "3ffdc2a19e781c45d2990c14e63e035004cea3f2",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required",
-        "neutral_or_skipped",
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "natekspencer/ha-pura",
@@ -1241,7 +1216,7 @@
       "head": "20b94a09195905aabdbabf2b590db71be14ee12d",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1682,34 +1657,12 @@
     {
       "repo": "thomasloven/hass-browser_mod",
       "number": 1447,
-      "state": "Open",
-      "head": "70d1dfc1f94f96f74f5b05fc79e49ec963699644",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "thomasloven/hass-browser_mod",
       "number": 1448,
-      "state": "Open",
-      "head": "55c74ae4946cb1a95c72f52504778c69b2e1d1b5",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "timmaurice/lovelace-rss-accordion",
