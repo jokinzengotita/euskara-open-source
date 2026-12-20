@@ -117,3 +117,14 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
+
+## Newly registered localization PRs (awaiting next status refresh)
+
+- https://github.com/KartoffelToby/better_thermostat/pull/3136
+- https://github.com/KartoffelToby/better_thermostat/pull/3137
+- https://github.com/jlvcm/ha-actualbudget/pull/71
+- https://github.com/jlvcm/ha-actualbudget/pull/72
+- https://github.com/absent42/Aqara-Advanced-Lighting/pull/125
+- https://github.com/absent42/Aqara-Advanced-Lighting/pull/126
+- https://github.com/RAR/ha-aqara-fp400/pull/38
+- https://github.com/RAR/ha-aqara-fp400/pull/39
