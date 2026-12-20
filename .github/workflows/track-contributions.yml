@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/track_contributions.py'
+      - 'scripts/test_track_contributions.py'
+      - '.github/workflows/track-contributions.yml'
 permissions:
   contents: write
   actions: read

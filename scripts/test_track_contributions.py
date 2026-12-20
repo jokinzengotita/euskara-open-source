@@ -1,5 +1,5 @@
 import unittest
-from track_contributions import allowlist, render, ci_state, latest, inspect, summarize, discovery_candidates
+from track_contributions import allowlist, render, ci_state, latest, inspect, summarize, discovery_candidates, automatic_title, refresh_rows, locale_only_files
 
 
 class TrackerTests(unittest.TestCase):
@@ -24,6 +24,74 @@ class TrackerTests(unittest.TestCase):
                  pr('Foo/OpenGym', 4, 'Basque translation'), pr('jokinzengotita/test', 5, 'Basque translation'),
                  pr('Foo/Bar', 6, 'Basque translation', 'other')]
         self.assertEqual(discovery_candidates(items, [('Foo/Bar', 1)]), [('foo/bar', 2)])
+
+    def test_automatic_title_is_narrow(self):
+        for title in ('Add Basque translation', 'Add Spanish translation',
+                      'feat(i18n): add Basque translation', 'Update Euskara translations',
+                      'Add Basque (eu-ES) translation', 'feat(translations): add Spanish (es) translation',
+                      'Complete and improve Spanish translations', 'Add missing Spanish Canvas label',
+                      'Add TotalPercentageGraph translation in Spanish locale', 'Add Basque translations for WebRTC',
+                      'feat: add Basque and Spanish translations'):
+            self.assertTrue(automatic_title(title), title)
+        for title in ('Fix Spanish translation and crash', 'Add French translation',
+                      'Add translations', 'Fix crash', 'Add Basque support and features'):
+            self.assertFalse(automatic_title(title), title)
+
+    def test_automatic_verification(self):
+        data = {'number': 1, 'user': {'login': 'jokinzengotita'},
+                'base': {'repo': {'private': False, 'full_name': 'Foo/Bar'}},
+                'title': 'Add Basque translation', 'state': 'closed', 'merged': True}
+        def get(path, *args): return [] if path.endswith('/files') else data
+        self.assertEqual(inspect('foo/bar', 1, get, automatic=True),
+                         {'repo': 'Foo/Bar', 'number': 1, 'state': 'Merged'})
+        for field, value in (('title', 'Fix crash'), ('user', {'login': 'other'}),
+                             ('base', {'repo': {'private': True, 'full_name': 'Foo/Bar'}}),
+                             ('base', {'repo': {'private': False, 'full_name': 'Wrong/Bar'}})):
+            original = data[field]
+            data[field] = value
+            with self.assertRaises(ValueError):
+                inspect('foo/bar', 1, get, automatic=True)
+            data[field] = original
+
+    def test_locale_file_fallback(self):
+        for path in ('custom_components/x/translations/eu.json', 'lang/es-ES.ini',
+                     'Resources/Resources.eu.resx', 'locales/eu/messages.po'):
+            self.assertTrue(locale_only_files([{'filename': path}]), path)
+        for path in ('src/main.py', 'src/es_client.ts', 'README.md', 'locale/fr.json'):
+            self.assertFalse(locale_only_files([{'filename': path}]), path)
+        self.assertFalse(locale_only_files([{'filename': 'eu.json'}, {'filename': 'src/main.py'}]))
+        data = {'number': 1, 'user': {'login': 'jokinzengotita'},
+                'base': {'repo': {'private': False, 'full_name': 'Foo/Bar'}},
+                'title': 'Update eu.json', 'state': 'closed', 'merged': True,
+                'changed_files': 1}
+        def get(path, *args):
+            return [{'filename': 'eu.json'}] if path.endswith('/files') else data
+        self.assertEqual(inspect('foo/bar', 1, get, automatic=True)['state'], 'Merged')
+
+    def test_register_automatic_and_keep_advisory(self):
+        refs = [('Old/Repo', 1)]
+        def lookup(repo, n, *, automatic=False):
+            if repo == 'bad/repo': raise ValueError('not verified')
+            return {'repo': repo, 'number': n, 'state': 'Merged' if not automatic else 'Open'}
+        candidates = [('new/repo', 2), ('bad/repo', 3), ('other/repo', 4)]
+        rows, summary = refresh_rows(refs, lookup, lambda _: (candidates, candidates[:2]))
+        self.assertEqual(len(rows), 2)
+        self.assertIn('1 automatically registered; 2 require inspection', summary)
+        self.assertIn('1 lookup/verification failures', summary)
+        self.assertNotIn('bad/repo', summary)
+        self.assertIn('Manual review', summary)
+        self.assertEqual(allowlist(render(rows, '2026-12-20')),
+                         [('new/repo', 2), ('Old/Repo', 1)])
+        again, _ = refresh_rows(allowlist(render(rows, '2026-12-20')), lookup,
+                                lambda _: ([], []))
+        self.assertEqual(len(again), 2)
+
+    def test_discovery_failure_keeps_registered(self):
+        def fail(_): raise OSError('offline')
+        rows, summary = refresh_rows([('Old/Repo', 1)],
+                                     lambda r, n: {'repo': r, 'number': n, 'state': 'Merged'}, fail)
+        self.assertEqual(len(rows), 1)
+        self.assertIn('Discovery unavailable', summary)
 
     def test_ci(self):
         self.assertEqual(ci_state([], [], []), ['no_checks_reported'])

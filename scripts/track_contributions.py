@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read the public PR allowlist in CONTRIBUTIONS.md; publish only metadata."""
+"""Track registered and automatically identified public localization PRs; publish only metadata."""
 import collections
 import datetime as dt
 import json
@@ -90,7 +90,7 @@ def ci_state(checks, statuses, runs):
     return sorted(flags or {'no_checks_reported'})
 
 
-def inspect(repo, number, get=api):
+def inspect(repo, number, get=api, *, automatic=False):
     prefix = f'/repos/{repo}'
     p = get(f'{prefix}/pulls/{number}')
     if p.get('number') != number or (p.get('user') or {}).get('login', '').lower() != OWNER:
@@ -100,6 +100,15 @@ def inspect(repo, number, get=api):
     state = 'Merged' if p.get('merged') is True else {'open': 'Open', 'closed': 'Closed without merge'}.get(p.get('state'))
     if not state:
         raise ValueError('Unknown PR state')
+    if automatic:
+        canonical = p.get('base', {}).get('repo', {}).get('full_name', '')
+        if canonical.lower() != repo.lower():
+            raise ValueError(f'Unexpected repository identity: {repo}#{number}')
+        if not automatic_title(p.get('title', '')):
+            files = get(f'{prefix}/pulls/{number}/files', True)
+            if len(files) != p.get('changed_files') or not locale_only_files(files):
+                raise NotLocalization(f'No sufficiently clear EU/ES localization signal: {repo}#{number}')
+        repo = canonical
     row = {'repo': repo, 'number': number, 'state': state}
     if state != 'Open':
         return row
@@ -146,7 +155,7 @@ def render(rows, date):
     groups = {s: [x for x in rows if x['state'] == s] for s in STATES}
     lines = ['# Contribution register', '', f'Status snapshot updated on **{date}** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.', '', '| Status | PRs |', '|---|---:|']
     lines += [f'| {s} | {len(groups[s])} |' for s in STATES]
-    lines += [f'| Total | {len(rows)} |', '', 'These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.', '', 'The register is the explicit tracking allowlist. Add new localization PR links here after publication; unrelated activity is never imported automatically.', '']
+    lines += [f'| Total | {len(rows)} |', '', 'These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.', '', 'The register retains previously tracked PRs and automatically adds public Basque or Spanish localization PRs identified by their titles or locale-only changed resources. Ambiguous changes are reported for inspection; unrelated activity is excluded.', '']
     for state, group in groups.items():
         lines += [f'## {state}', '', '| Repository | Pull requests |', '|---|---|']
         by_repo = collections.defaultdict(list)
@@ -186,7 +195,43 @@ def summarize(rows, previous):
 
 
 
-def discovery_candidates(items, refs):
+class NotLocalization(ValueError):
+    """Public contribution has insufficient evidence of EU/ES localization."""
+
+
+LANGUAGE = re.compile(r'\b(basque|euskara|spanish|castellano)\b', re.I)
+LOCALIZATION = re.compile(r'\b(translations?|locali[sz]ation|locales?|labels?|i18n|l10n)\b', re.I)
+MIXED_SCOPE = re.compile(r'\b(crash|refactor|features?|performance|vulnerability|authentication)\b', re.I)
+LOCALE_PART = re.compile(r'(?<![A-Za-z0-9])(?:eu(?:[-_]ES)?|es(?:[-_][A-Za-z]{2})?|basque|euskara|spanish|castellano)(?![A-Za-z0-9])', re.I)
+LOCALE_EXT = {'.json', '.po', '.pot', '.mo', '.ini', '.xml', '.resx', '.ts', '.qm',
+              '.yml', '.yaml', '.strings', '.arb', '.ftl', '.properties', '.xlf',
+              '.xliff', '.txt', '.md', '.html', '.lang', '.csv'}
+
+
+def automatic_title(title):
+    # Explicit language and localization terminology, independent of title convention;
+    # clearly mixed functional scope is checked by the stricter file-only fallback.
+    return bool(LANGUAGE.search(title) and LOCALIZATION.search(title) and not MIXED_SCOPE.search(title))
+
+
+def locale_only_files(files):
+    # Consider only locale-named resource files, never arbitrary code. All changed
+    # files must qualify if the title alone does not establish localization.
+    # .ts is a Qt XML translation format, but also TypeScript: accept only in locale dirs.
+    def localized(path):
+        from pathlib import PurePosixPath
+        p = PurePosixPath(path)
+        if p.suffix.lower() not in LOCALE_EXT or not LOCALE_PART.search(path):
+            return False
+        if p.suffix.lower() == '.ts':
+            return any(x.lower() in ('translations', 'i18n', 'locales', 'locale', 'lang', 'l10n') for x in p.parts[:-1]) and bool(LOCALE_PART.search(p.stem))
+        return True
+    return bool(files) and all(f.get('filename') and localized(f['filename'])
+                               and (not f.get('previous_filename') or localized(f['previous_filename']))
+                               for f in files)
+
+
+def discovery_candidates(items, refs, *, automatic=False):
     approved = {(repo.lower(), n) for repo, n in refs}
     found = set()
     for item in items:
@@ -196,7 +241,7 @@ def discovery_candidates(items, refs):
         repo, n = match.group(1), int(match.group(2))
         if (repo.lower(), n) in approved or 'opengym' in repo.lower() or repo.lower().startswith(OWNER + '/'):
             continue
-        if not re.search(r'\b(translation[s]?|locali[sz]ation|basque|spanish|euskara|i18n|l10n)\b', item.get('title', ''), re.I):
+        if not automatic and not (LANGUAGE.search(item.get('title', '')) or LOCALIZATION.search(item.get('title', '')) or LOCALE_PART.search(item.get('title', ''))):
             continue
         found.add((repo.lower(), n))
     return sorted(found)
@@ -207,7 +252,7 @@ def discover(refs):
     since = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=90)).isoformat()
     items = []
     for page in range(1, 11):
-        query = urllib.parse.urlencode({'q': f'is:pr author:{OWNER} created:>={since}', 'per_page': 100, 'page': page})
+        query = urllib.parse.urlencode({'q': f'is:pr is:public author:{OWNER} created:>={since}', 'per_page': 100, 'page': page})
         request = urllib.request.Request(API + '/search/issues?' + query, headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'EU-OSS-tracker'})
         with urllib.request.urlopen(request, timeout=30) as response:
             data = json.load(response)
@@ -218,25 +263,44 @@ def discover(refs):
         if not more:
             if len(items) != data['total_count']:
                 raise ValueError('Discovery count changed during pagination')
-            return discovery_candidates(items, refs)
+            return discovery_candidates(items, refs), discovery_candidates(items, refs, automatic=True)
     raise ValueError('Discovery pagination limit exceeded')
 
 
-def discovery_summary(refs):
+def refresh_rows(refs, get_rows=inspect, discover_rows=discover):
+    # Registered PR lookups remain mandatory. Discovery failure never erases them.
+    rows = [get_rows(repo, n) for repo, n in refs]
     try:
-        missing = discover(refs)
-    except (OSError, ValueError, KeyError):
-        return '\n### Unregistered PR discovery\n\nDiscovery unavailable; manual registration still required.\n'
-    lines = ['\n### Unregistered PR discovery', '', f'{len(missing)} potential localization PRs require explicit registration (last 90 days).']
-    lines.extend(f'- [{repo}#{n}](https://github.com/{repo}/pull/{n})' for repo, n in missing)
-    return '\n'.join(lines) + '\n'
+        candidates, automatic = discover_rows(refs)
+    except (OSError, ValueError, KeyError) as e:
+        return rows, '\n### Unregistered PR discovery\n\nDiscovery unavailable; existing register refreshed only.\n'
+    registered = []
+    failed = []
+    for repo, n in automatic:
+        try:
+            row = get_rows(repo, n, automatic=True)
+        except NotLocalization:
+            continue
+        except (OSError, RuntimeError, ValueError, KeyError):
+            failed.append((repo, n))
+            continue
+        rows.append(row)
+        registered.append((repo, n))
+    rows.sort(key=lambda row: (row['repo'].lower(), row['number']))
+    advisory = sorted(set(candidates) - set(registered) - set(failed))
+    lines = ['\n### Unregistered PR discovery', '',
+             f'{len(registered)} automatically registered; {len(advisory) + len(failed)} require inspection.',
+             f'{len(failed)} lookup/verification failures (identifiers withheld).']
+    lines.extend(f'- Registered: [{repo}#{n}](https://github.com/{repo}/pull/{n})' for repo, n in registered)
+    lines.extend(f'- Manual review: [{repo}#{n}](https://github.com/{repo}/pull/{n})' for repo, n in advisory)
+    return rows, '\n'.join(lines) + '\n'
 
 
 def main():
     md = REGISTER.read_text(encoding='utf-8')
     refs = allowlist(md)
     previous = json.loads(STATUS.read_text(encoding='utf-8'))['prs'] if STATUS.exists() else []
-    rows = [inspect(repo, n) for repo, n in refs]  # mandatory failures stop before any writes
+    rows, discovery_report = refresh_rows(refs)
     # A previously known merge must never be downgraded silently.
     old = {(x['repo'].lower(), x['number']): x['state'] for x in previous}
     for row in rows:
@@ -252,7 +316,7 @@ def main():
     if not STATUS.exists() or STATUS.read_text(encoding='utf-8') != status:
         STATUS.parent.mkdir(exist_ok=True)
         STATUS.write_text(status, encoding='utf-8')
-    summary = summarize(rows, previous) + discovery_summary(refs)
+    summary = summarize(rows, previous) + discovery_report
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
             f.write(summary)

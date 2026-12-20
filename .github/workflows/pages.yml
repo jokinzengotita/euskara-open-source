@@ -1,11 +1,16 @@
 name: Publish EU-OSS website
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Track EU-OSS contributions']
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '47 * * * *'
   push:
     branches: [main]
     paths:
+      - 'tracking/status.json'
       - 'site/**'
       - 'brand/**'
       - 'scripts/build_site.py'
@@ -18,12 +23,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
+          ref: main
           persist-credentials: false
       - run: python3 -B -m unittest discover -s scripts -p 'test_build_site.py'
       - run: python3 -B scripts/build_site.py --output "$RUNNER_TEMP/public-site"
