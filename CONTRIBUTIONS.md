@@ -1,13 +1,13 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-18** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-20** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 61 |
-| Open | 41 |
+| Merged | 80 |
+| Open | 62 |
 | Closed without merge | 7 |
-| Total | 109 |
+| Total | 149 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -18,9 +18,12 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | Repository | Pull requests |
 |---|---|
 | [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
+| [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
+| [custom-components/places](https://github.com/custom-components/places) | [#598](https://github.com/custom-components/places/pull/598), [#599](https://github.com/custom-components/places/pull/599) |
 | [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
+| [EuleMitKeule/device-tools](https://github.com/EuleMitKeule/device-tools) | [#101](https://github.com/EuleMitKeule/device-tools/pull/101) |
 | [exeldro/obs-3d-effect](https://github.com/exeldro/obs-3d-effect) | [#26](https://github.com/exeldro/obs-3d-effect/pull/26) |
 | [exeldro/obs-audio-monitor](https://github.com/exeldro/obs-audio-monitor) | [#117](https://github.com/exeldro/obs-audio-monitor/pull/117), [#118](https://github.com/exeldro/obs-audio-monitor/pull/118) |
 | [exeldro/obs-downstream-keyer](https://github.com/exeldro/obs-downstream-keyer) | [#72](https://github.com/exeldro/obs-downstream-keyer/pull/72) |
@@ -38,47 +41,72 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [exeldro/obs-source-switcher](https://github.com/exeldro/obs-source-switcher) | [#27](https://github.com/exeldro/obs-source-switcher/pull/27), [#28](https://github.com/exeldro/obs-source-switcher/pull/28) |
 | [exeldro/obs-transition-table](https://github.com/exeldro/obs-transition-table) | [#36](https://github.com/exeldro/obs-transition-table/pull/36), [#37](https://github.com/exeldro/obs-transition-table/pull/37) |
 | [fablabnbg/inkscape-silhouette](https://github.com/fablabnbg/inkscape-silhouette) | [#425](https://github.com/fablabnbg/inkscape-silhouette/pull/425), [#426](https://github.com/fablabnbg/inkscape-silhouette/pull/426) |
+| [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) | [#159](https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/159), [#160](https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/160) |
 | [FuzzyMistborn/YourDAV](https://github.com/FuzzyMistborn/YourDAV) | [#132](https://github.com/FuzzyMistborn/YourDAV/pull/132), [#133](https://github.com/FuzzyMistborn/YourDAV/pull/133) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
+| [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) | [#1323](https://github.com/leikoilja/ha-google-home/pull/1323) |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
+| [luuquangvu/blueprints-updater](https://github.com/luuquangvu/blueprints-updater) | [#286](https://github.com/luuquangvu/blueprints-updater/pull/286) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
+| [mayerwin/HA-Merge-Sensor-History](https://github.com/mayerwin/HA-Merge-Sensor-History) | [#32](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32), [#33](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33) |
+| [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
+| [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) | [#948](https://github.com/pkissling/clock-weather-card/pull/948) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
 | [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
+| [Shaffer-Softworks/hyperhdr-ha](https://github.com/Shaffer-Softworks/hyperhdr-ha) | [#145](https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/145) |
+| [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) | [#235](https://github.com/slashback100/presence_simulation/pull/235) |
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
+| [tronikos/nest_legacy](https://github.com/tronikos/nest_legacy) | [#124](https://github.com/tronikos/nest_legacy/pull/124), [#125](https://github.com/tronikos/nest_legacy/pull/125) |
+| [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) | [#192](https://github.com/twrecked/hass-virtual/pull/192) |
 | [univrsal/input-overlay](https://github.com/univrsal/input-overlay) | [#561](https://github.com/univrsal/input-overlay/pull/561), [#562](https://github.com/univrsal/input-overlay/pull/562) |
 | [univrsal/tuna](https://github.com/univrsal/tuna) | [#252](https://github.com/univrsal/tuna/pull/252), [#253](https://github.com/univrsal/tuna/pull/253) |
 | [vemboy200/ha-ecovacs-winbot](https://github.com/vemboy200/ha-ecovacs-winbot) | [#15](https://github.com/vemboy200/ha-ecovacs-winbot/pull/15), [#16](https://github.com/vemboy200/ha-ecovacs-winbot/pull/16) |
+| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#123](https://github.com/willsanderson/Hemma/pull/123) |
 | [wittypluck/ha-unifi-network](https://github.com/wittypluck/ha-unifi-network) | [#22](https://github.com/wittypluck/ha-unifi-network/pull/22), [#23](https://github.com/wittypluck/ha-unifi-network/pull/23) |
 
 ## Open
 
 | Repository | Pull requests |
 |---|---|
+| [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
+| [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
+| [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
+| [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) | [#451](https://github.com/custom-components/remote_homeassistant/pull/451) |
+| [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
+| [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
+| [jhansche/ha-birdbuddy](https://github.com/jhansche/ha-birdbuddy) | [#123](https://github.com/jhansche/ha-birdbuddy/pull/123), [#124](https://github.com/jhansche/ha-birdbuddy/pull/124) |
+| [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
+| [mjcumming/wiim](https://github.com/mjcumming/wiim) | [#347](https://github.com/mjcumming/wiim/pull/347), [#348](https://github.com/mjcumming/wiim/pull/348) |
+| [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
+| [nimroddolev/chime_tts](https://github.com/nimroddolev/chime_tts) | [#384](https://github.com/nimroddolev/chime_tts/pull/384) |
 | [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
+| [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
 | [psincraian/precios-tur-homeassistant](https://github.com/psincraian/precios-tur-homeassistant) | [#65](https://github.com/psincraian/precios-tur-homeassistant/pull/65), [#66](https://github.com/psincraian/precios-tur-homeassistant/pull/66) |
 | [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) | [#342](https://github.com/royshil/obs-localvocal/pull/342), [#343](https://github.com/royshil/obs-localvocal/pull/343) |
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
+| [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
+| [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 
 ## Closed without merge
@@ -89,46 +117,3 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
-
-## Newly registered localization PRs (awaiting next status refresh)
-
-- https://github.com/AlexxIT/SonoffLAN/pull/1964
-- https://github.com/EuleMitKeule/device-tools/pull/101
-- https://github.com/Gh61/lovelace-hue-like-light-card/pull/541
-- https://github.com/JonahKr/power-distribution-card/pull/203
-- https://github.com/JonahKr/power-distribution-card/pull/204
-- https://github.com/Olen/home-assistant-openplantbook/pull/139
-- https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/145
-- https://github.com/SoerenKaiser99/parcel_tracker/pull/109
-- https://github.com/SoerenKaiser99/parcel_tracker/pull/110
-- https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383
-- https://github.com/alexpfau/calendar-card-pro/pull/1374
-- https://github.com/bastgau/ha-pi-hole-v6/pull/263
-- https://github.com/custom-components/ble_monitor/pull/1649
-- https://github.com/custom-components/ble_monitor/pull/1650
-- https://github.com/custom-components/places/pull/598
-- https://github.com/custom-components/places/pull/599
-- https://github.com/custom-components/remote_homeassistant/pull/451
-- https://github.com/dummylabs/thewatchman/pull/355
-- https://github.com/dummylabs/thewatchman/pull/356
-- https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/159
-- https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/160
-- https://github.com/jhansche/ha-birdbuddy/pull/123
-- https://github.com/jhansche/ha-birdbuddy/pull/124
-- https://github.com/leikoilja/ha-google-home/pull/1323
-- https://github.com/luuquangvu/blueprints-updater/pull/286
-- https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32
-- https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33
-- https://github.com/mjcumming/wiim/pull/347
-- https://github.com/mjcumming/wiim/pull/348
-- https://github.com/natekspencer/ha-bedjet/pull/85
-- https://github.com/natekspencer/ha-bedjet/pull/86
-- https://github.com/natekspencer/ha-pura/pull/207
-- https://github.com/natekspencer/ha-pura/pull/208
-- https://github.com/nimroddolev/chime_tts/pull/384
-- https://github.com/pkissling/clock-weather-card/pull/948
-- https://github.com/slashback100/presence_simulation/pull/235
-- https://github.com/tronikos/nest_legacy/pull/124
-- https://github.com/tronikos/nest_legacy/pull/125
-- https://github.com/twrecked/hass-virtual/pull/192
-- https://github.com/willsanderson/Hemma/pull/123

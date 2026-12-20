@@ -12,6 +12,27 @@
       "state": "Merged"
     },
     {
+      "repo": "alexpfau/calendar-card-pro",
+      "number": 1374,
+      "state": "Merged"
+    },
+    {
+      "repo": "AlexxIT/SonoffLAN",
+      "number": 1964,
+      "state": "Open",
+      "head": "a3d24c14eb44ac8380ef74031f50ba9e4e142110",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "AlexxIT/StreamAssist",
       "number": 72,
       "state": "Open",
@@ -128,6 +149,22 @@
       "state": "Merged"
     },
     {
+      "repo": "bastgau/ha-pi-hole-v6",
+      "number": 263,
+      "state": "Open",
+      "head": "4a6895959f03b530063653d1ecce6c8b638c1465",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "blakeblackshear/frigate-hass-integration",
       "number": 1203,
       "state": "Open",
@@ -208,8 +245,106 @@
       ]
     },
     {
+      "repo": "custom-components/ble_monitor",
+      "number": 1649,
+      "state": "Open",
+      "head": "e90fa890efaffebd1f09806f1546437337be5f33",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "custom-components/ble_monitor",
+      "number": 1650,
+      "state": "Open",
+      "head": "506f9511c15ffcf63d666814a13fa57670d6c7fc",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "custom-components/places",
+      "number": 598,
+      "state": "Merged"
+    },
+    {
+      "repo": "custom-components/places",
+      "number": 599,
+      "state": "Merged"
+    },
+    {
+      "repo": "custom-components/remote_homeassistant",
+      "number": 451,
+      "state": "Open",
+      "head": "2904efe89ea9e30dc7adb57bc236930b5417733e",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
       "repo": "domidyon/roborock-vacuum-map-card",
       "number": 30,
+      "state": "Merged"
+    },
+    {
+      "repo": "dummylabs/thewatchman",
+      "number": 355,
+      "state": "Open",
+      "head": "559eb71acb91a01bffc9067be53c180032bab67d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "dummylabs/thewatchman",
+      "number": 356,
+      "state": "Open",
+      "head": "bb14803b42b9bf27cdb07178353d7f8fa00753b7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "EuleMitKeule/device-tools",
+      "number": 101,
       "state": "Merged"
     },
     {
@@ -491,6 +626,16 @@
       ]
     },
     {
+      "repo": "francois-le-ko4la/lovelace-entity-progress-card",
+      "number": 159,
+      "state": "Merged"
+    },
+    {
+      "repo": "francois-le-ko4la/lovelace-entity-progress-card",
+      "number": 160,
+      "state": "Merged"
+    },
+    {
       "repo": "FuzzyMistborn/YourDAV",
       "number": 132,
       "state": "Merged"
@@ -499,6 +644,22 @@
       "repo": "FuzzyMistborn/YourDAV",
       "number": 133,
       "state": "Merged"
+    },
+    {
+      "repo": "Gh61/lovelace-hue-like-light-card",
+      "number": 541,
+      "state": "Open",
+      "head": "a13903f920cb182b424bbd7281d2a43682aba2b5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-19T15:32:08Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
     },
     {
       "repo": "hiall-fyi/tado_ce",
@@ -513,6 +674,75 @@
     {
       "repo": "hiall-fyi/tado_ce",
       "number": 437,
+      "state": "Merged"
+    },
+    {
+      "repo": "jhansche/ha-birdbuddy",
+      "number": 123,
+      "state": "Open",
+      "head": "d80c893da60d2ad7e5bde5d0381564a45bad196c",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "jhansche/ha-birdbuddy",
+      "number": 124,
+      "state": "Open",
+      "head": "e5b0ec31afb3f8c2cdf35804f799997b5822f79d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "JonahKr/power-distribution-card",
+      "number": 203,
+      "state": "Open",
+      "head": "2b8cf50da863740b41a091b98faedac4c96b7ab1",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "JonahKr/power-distribution-card",
+      "number": 204,
+      "state": "Open",
+      "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "leikoilja/ha-google-home",
+      "number": 1323,
       "state": "Merged"
     },
     {
@@ -540,6 +770,11 @@
       "ci": [
         "action_required"
       ]
+    },
+    {
+      "repo": "luuquangvu/blueprints-updater",
+      "number": 286,
+      "state": "Merged"
     },
     {
       "repo": "M-Igashi/mp3rgain",
@@ -593,6 +828,16 @@
       "state": "Merged"
     },
     {
+      "repo": "mayerwin/HA-Merge-Sensor-History",
+      "number": 32,
+      "state": "Merged"
+    },
+    {
+      "repo": "mayerwin/HA-Merge-Sensor-History",
+      "number": 33,
+      "state": "Merged"
+    },
+    {
       "repo": "MindFreeze/ha-sankey-chart",
       "number": 413,
       "state": "Open",
@@ -628,6 +873,83 @@
       "repo": "Mintplex-Labs/anything-llm",
       "number": 7583,
       "state": "Closed without merge"
+    },
+    {
+      "repo": "mjcumming/wiim",
+      "number": 347,
+      "state": "Open",
+      "head": "68795ddb6dc760b2b5e4a0ce17717c4fa5d09180",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "mjcumming/wiim",
+      "number": 348,
+      "state": "Open",
+      "head": "8497c6165668361a0441c387b4c3dfaaad8d4f01",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "natekspencer/ha-bedjet",
+      "number": 85,
+      "state": "Open",
+      "head": "b9600e15a81e44fb6e3db7f4f8ac637a34026a83",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "natekspencer/ha-bedjet",
+      "number": 86,
+      "state": "Open",
+      "head": "3ffdc2a19e781c45d2990c14e63e035004cea3f2",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
+      "repo": "natekspencer/ha-pura",
+      "number": 207,
+      "state": "Merged"
+    },
+    {
+      "repo": "natekspencer/ha-pura",
+      "number": 208,
+      "state": "Merged"
     },
     {
       "repo": "Nerivec/zigbee2mqtt-windfront",
@@ -694,6 +1016,22 @@
       ]
     },
     {
+      "repo": "nimroddolev/chime_tts",
+      "number": 384,
+      "state": "Open",
+      "head": "a7a6e9490bc0915f08cfe13bcf0e2ee355676f17",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "norihiro/obs-text-pthread",
       "number": 74,
       "state": "Open",
@@ -724,6 +1062,27 @@
       "ci": [
         "action_required"
       ]
+    },
+    {
+      "repo": "Olen/home-assistant-openplantbook",
+      "number": 139,
+      "state": "Open",
+      "head": "31149815ccce9c7f40e54089133bdb42213221e7",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "pkissling/clock-weather-card",
+      "number": 948,
+      "state": "Merged"
     },
     {
       "repo": "Pouzor/homelable-hacs",
@@ -832,6 +1191,11 @@
       ]
     },
     {
+      "repo": "Shaffer-Softworks/hyperhdr-ha",
+      "number": 145,
+      "state": "Merged"
+    },
+    {
       "repo": "siku2/hass-dingz",
       "number": 103,
       "state": "Open",
@@ -852,6 +1216,43 @@
       "number": 104,
       "state": "Open",
       "head": "2fe0092ecab63f7dba93ab515b600b89ce38c63d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "slashback100/presence_simulation",
+      "number": 235,
+      "state": "Merged"
+    },
+    {
+      "repo": "SoerenKaiser99/parcel_tracker",
+      "number": 109,
+      "state": "Open",
+      "head": "a6eac385e092f3af3b1418e4fc17ffdeec0ea3f6",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "SoerenKaiser99/parcel_tracker",
+      "number": 110,
+      "state": "Open",
+      "head": "d65d1354cb0701b0db3e41606e292823bbc023c3",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -913,6 +1314,37 @@
     {
       "repo": "timmaurice/lovelace-rss-accordion",
       "number": 95,
+      "state": "Merged"
+    },
+    {
+      "repo": "TimSoethout/goodwe-sems-home-assistant",
+      "number": 383,
+      "state": "Open",
+      "head": "62dcfc73d7cfae3894ae5c2d0ee4930fa8e88dd0",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "tronikos/nest_legacy",
+      "number": 124,
+      "state": "Merged"
+    },
+    {
+      "repo": "tronikos/nest_legacy",
+      "number": 125,
+      "state": "Merged"
+    },
+    {
+      "repo": "twrecked/hass-virtual",
+      "number": 192,
       "state": "Merged"
     },
     {
@@ -986,6 +1418,11 @@
       "repo": "willsanderson/Hemma",
       "number": 116,
       "state": "Closed without merge"
+    },
+    {
+      "repo": "willsanderson/Hemma",
+      "number": 123,
+      "state": "Merged"
     },
     {
       "repo": "wittypluck/ha-unifi-network",
