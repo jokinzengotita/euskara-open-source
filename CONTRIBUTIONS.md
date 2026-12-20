@@ -89,3 +89,46 @@ The register is the explicit tracking allowlist. Add new localization PR links h
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
+
+## Newly registered localization PRs (awaiting next status refresh)
+
+- https://github.com/AlexxIT/SonoffLAN/pull/1964
+- https://github.com/EuleMitKeule/device-tools/pull/101
+- https://github.com/Gh61/lovelace-hue-like-light-card/pull/541
+- https://github.com/JonahKr/power-distribution-card/pull/203
+- https://github.com/JonahKr/power-distribution-card/pull/204
+- https://github.com/Olen/home-assistant-openplantbook/pull/139
+- https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/145
+- https://github.com/SoerenKaiser99/parcel_tracker/pull/109
+- https://github.com/SoerenKaiser99/parcel_tracker/pull/110
+- https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383
+- https://github.com/alexpfau/calendar-card-pro/pull/1374
+- https://github.com/bastgau/ha-pi-hole-v6/pull/263
+- https://github.com/custom-components/ble_monitor/pull/1649
+- https://github.com/custom-components/ble_monitor/pull/1650
+- https://github.com/custom-components/places/pull/598
+- https://github.com/custom-components/places/pull/599
+- https://github.com/custom-components/remote_homeassistant/pull/451
+- https://github.com/dummylabs/thewatchman/pull/355
+- https://github.com/dummylabs/thewatchman/pull/356
+- https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/159
+- https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/160
+- https://github.com/jhansche/ha-birdbuddy/pull/123
+- https://github.com/jhansche/ha-birdbuddy/pull/124
+- https://github.com/leikoilja/ha-google-home/pull/1323
+- https://github.com/luuquangvu/blueprints-updater/pull/286
+- https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32
+- https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33
+- https://github.com/mjcumming/wiim/pull/347
+- https://github.com/mjcumming/wiim/pull/348
+- https://github.com/natekspencer/ha-bedjet/pull/85
+- https://github.com/natekspencer/ha-bedjet/pull/86
+- https://github.com/natekspencer/ha-pura/pull/207
+- https://github.com/natekspencer/ha-pura/pull/208
+- https://github.com/nimroddolev/chime_tts/pull/384
+- https://github.com/pkissling/clock-weather-card/pull/948
+- https://github.com/slashback100/presence_simulation/pull/235
+- https://github.com/tronikos/nest_legacy/pull/124
+- https://github.com/tronikos/nest_legacy/pull/125
+- https://github.com/twrecked/hass-virtual/pull/192
+- https://github.com/willsanderson/Hemma/pull/123
