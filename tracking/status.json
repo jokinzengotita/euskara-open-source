@@ -570,16 +570,15 @@
       "repo": "mampfes/hacs_waste_collection_schedule",
       "number": 8420,
       "state": "Open",
-      "head": "75d73be020f2ed2fd7616c726435899a8f598a65",
+      "head": "36ca54182bd6a6d6ec5b11b853e3a0a620b77828",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "conflict",
+      "mergeability": "unknown",
       "draft": false,
-      "reviews": 0,
-      "review_latest": "",
+      "reviews": 1,
+      "review_latest": "2026-12-19T23:17:11Z",
       "changes_requested": 0,
       "ci": [
-        "failure",
         "success"
       ]
     },
