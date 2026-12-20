@@ -12,6 +12,38 @@
       "state": "Merged"
     },
     {
+      "repo": "absent42/Aqara-Advanced-Lighting",
+      "number": 125,
+      "state": "Open",
+      "head": "65263415e2c5aa404be0d0b450a73ef9e0763b07",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "absent42/Aqara-Advanced-Lighting",
+      "number": 126,
+      "state": "Open",
+      "head": "05157e7be51ab48ea0de1d54c299c2aacbc44ef5",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "alexpfau/calendar-card-pro",
       "number": 1374,
       "state": "Merged"
@@ -291,19 +323,7 @@
     {
       "repo": "custom-components/remote_homeassistant",
       "number": 451,
-      "state": "Open",
-      "head": "2904efe89ea9e30dc7adb57bc236930b5417733e",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required",
-        "success"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "domidyon/roborock-vacuum-map-card",
@@ -679,8 +699,18 @@
     {
       "repo": "jhansche/ha-birdbuddy",
       "number": 123,
+      "state": "Merged"
+    },
+    {
+      "repo": "jhansche/ha-birdbuddy",
+      "number": 124,
+      "state": "Merged"
+    },
+    {
+      "repo": "jlvcm/ha-actualbudget",
+      "number": 71,
       "state": "Open",
-      "head": "d80c893da60d2ad7e5bde5d0381564a45bad196c",
+      "head": "e12cf87328c48469efed3ad5d5c22d566a1cd7bf",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -693,10 +723,10 @@
       ]
     },
     {
-      "repo": "jhansche/ha-birdbuddy",
-      "number": 124,
+      "repo": "jlvcm/ha-actualbudget",
+      "number": 72,
       "state": "Open",
-      "head": "e5b0ec31afb3f8c2cdf35804f799997b5822f79d",
+      "head": "64f3eaae15b547c055ce839dc9be3f14d6cc59e3",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -731,13 +761,47 @@
       "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
         "action_required"
+      ]
+    },
+    {
+      "repo": "KartoffelToby/better_thermostat",
+      "number": 3136,
+      "state": "Open",
+      "head": "ba19fd275d9c4c58b0d0fc302fded5fb67af660e",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-20T12:44:04Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "KartoffelToby/better_thermostat",
+      "number": 3137,
+      "state": "Open",
+      "head": "14c3a303c4c15c598c17dbe609e386e526915791",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-20T12:44:16Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
       ]
     },
     {
@@ -1151,6 +1215,16 @@
     {
       "repo": "raetha/ha-dockhand",
       "number": 138,
+      "state": "Merged"
+    },
+    {
+      "repo": "RAR/ha-aqara-fp400",
+      "number": 38,
+      "state": "Merged"
+    },
+    {
+      "repo": "RAR/ha-aqara-fp400",
+      "number": 39,
       "state": "Merged"
     },
     {
