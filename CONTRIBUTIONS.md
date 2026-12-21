@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-21** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 93 |
-| Open | 81 |
+| Merged | 95 |
+| Open | 79 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -55,6 +55,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418), [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [mayerwin/HA-Merge-Sensor-History](https://github.com/mayerwin/HA-Merge-Sensor-History) | [#32](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32), [#33](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33) |
+| [mjcumming/wiim](https://github.com/mjcumming/wiim) | [#347](https://github.com/mjcumming/wiim/pull/347), [#348](https://github.com/mjcumming/wiim/pull/348) |
 | [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
 | [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
@@ -106,7 +107,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
-| [mjcumming/wiim](https://github.com/mjcumming/wiim) | [#347](https://github.com/mjcumming/wiim/pull/347), [#348](https://github.com/mjcumming/wiim/pull/348) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |

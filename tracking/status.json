@@ -864,8 +864,8 @@
       "repo": "JonahKr/power-distribution-card",
       "number": 203,
       "state": "Open",
-      "head": "2b8cf50da863740b41a091b98faedac4c96b7ab1",
-      "comments": 1,
+      "head": "09257c7f2c3718f972f251ab558bf098d8aabe01",
+      "comments": 2,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
@@ -880,7 +880,7 @@
       "repo": "JonahKr/power-distribution-card",
       "number": 204,
       "state": "Open",
-      "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
+      "head": "0e0cda516f1b15eae0509b5e92e9a8c0834e8c72",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1026,10 +1026,10 @@
       "repo": "lunarok/ha-circadian-layers",
       "number": 36,
       "state": "Open",
-      "head": "586d480192af59308628bb3f5a7dac0a75d717e5",
+      "head": "1ab2c5232292501c739006910e32aca5fd12d091",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "conflict",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1133,34 +1133,12 @@
     {
       "repo": "mjcumming/wiim",
       "number": 347,
-      "state": "Open",
-      "head": "68795ddb6dc760b2b5e4a0ce17717c4fa5d09180",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "mjcumming/wiim",
       "number": 348,
-      "state": "Open",
-      "head": "8497c6165668361a0441c387b4c3dfaaad8d4f01",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "moralmunky/Home-Assistant-Mail-And-Packages",
@@ -1320,7 +1298,7 @@
       "number": 75,
       "state": "Open",
       "head": "fd287eb03f4e0146ec05e1aaf93021927ef68303",
-      "comments": 2,
+      "comments": 3,
       "review_comments": 1,
       "mergeability": "mergeable",
       "draft": false,
