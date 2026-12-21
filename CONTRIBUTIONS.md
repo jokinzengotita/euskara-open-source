@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-21** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 92 |
-| Open | 82 |
+| Merged | 93 |
+| Open | 81 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -52,7 +52,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [luuquangvu/blueprints-updater](https://github.com/luuquangvu/blueprints-updater) | [#286](https://github.com/luuquangvu/blueprints-updater/pull/286) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
-| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418) |
+| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418), [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [martindell/ha-entity-notes](https://github.com/martindell/ha-entity-notes) | [#59](https://github.com/martindell/ha-entity-notes/pull/59), [#60](https://github.com/martindell/ha-entity-notes/pull/60) |
 | [mayerwin/HA-Merge-Sensor-History](https://github.com/mayerwin/HA-Merge-Sensor-History) | [#32](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/32), [#33](https://github.com/mayerwin/HA-Merge-Sensor-History/pull/33) |
 | [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
@@ -105,7 +105,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
-| [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [mjcumming/wiim](https://github.com/mjcumming/wiim) | [#347](https://github.com/mjcumming/wiim/pull/347), [#348](https://github.com/mjcumming/wiim/pull/348) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
