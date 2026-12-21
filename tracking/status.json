@@ -204,18 +204,7 @@
     {
       "repo": "bastgau/ha-pi-hole-v6",
       "number": 263,
-      "state": "Open",
-      "head": "4a6895959f03b530063653d1ecce6c8b638c1465",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "blakeblackshear/frigate-hass-integration",
@@ -876,9 +865,9 @@
       "number": 203,
       "state": "Open",
       "head": "2b8cf50da863740b41a091b98faedac4c96b7ab1",
-      "comments": 0,
+      "comments": 1,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -894,7 +883,7 @@
       "head": "e2fc45e0e4af937b97fa37454b0ec02f0d356e32",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1216,7 +1205,7 @@
       "head": "20b94a09195905aabdbabf2b590db71be14ee12d",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1264,7 +1253,7 @@
       "head": "f61a5e8333c5af554b95e8fbec8a81ad65a0a3e5",
       "comments": 2,
       "review_comments": 2,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 2,
       "review_latest": "2026-12-11T09:52:51Z",

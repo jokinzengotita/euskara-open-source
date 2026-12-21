@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-20** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-21** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 91 |
-| Open | 83 |
+| Merged | 92 |
+| Open | 82 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -22,6 +22,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
+| [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [custom-components/places](https://github.com/custom-components/places) | [#598](https://github.com/custom-components/places/pull/598), [#599](https://github.com/custom-components/places/pull/599) |
 | [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) | [#451](https://github.com/custom-components/remote_homeassistant/pull/451) |
 | [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
@@ -83,7 +84,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
-| [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | [#338](https://github.com/builtbybel/FluentCleaner/pull/338) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
