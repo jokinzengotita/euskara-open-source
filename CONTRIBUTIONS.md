@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-22** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 99 |
-| Open | 75 |
+| Merged | 101 |
+| Open | 73 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -23,6 +23,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
 | [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
+| [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
 | [custom-components/places](https://github.com/custom-components/places) | [#598](https://github.com/custom-components/places/pull/598), [#599](https://github.com/custom-components/places/pull/599) |
 | [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) | [#451](https://github.com/custom-components/remote_homeassistant/pull/451) |
 | [Cyrelion/unifi-network-monitor](https://github.com/Cyrelion/unifi-network-monitor) | [#8](https://github.com/Cyrelion/unifi-network-monitor/pull/8), [#9](https://github.com/Cyrelion/unifi-network-monitor/pull/9) |
@@ -92,7 +93,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
 | [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |
-| [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
