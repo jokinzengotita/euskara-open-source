@@ -245,7 +245,7 @@
       "head": "c355b59d739544b0eb38c4804514b2b956d5bbb5",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -343,11 +343,11 @@
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
-      "reviews": 0,
-      "review_latest": "",
+      "reviews": 1,
+      "review_latest": "2026-12-22T11:14:58Z",
       "changes_requested": 0,
       "ci": [
-        "action_required",
+        "failure",
         "success"
       ]
     },
@@ -360,11 +360,11 @@
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
-      "reviews": 0,
-      "review_latest": "",
+      "reviews": 1,
+      "review_latest": "2026-12-22T11:15:22Z",
       "changes_requested": 0,
       "ci": [
-        "action_required",
+        "failure",
         "success"
       ]
     },
@@ -386,34 +386,12 @@
     {
       "repo": "Cyrelion/unifi-network-monitor",
       "number": 8,
-      "state": "Open",
-      "head": "746384f368fce3f470c31fbc85967baf5ff4fe2f",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "Cyrelion/unifi-network-monitor",
       "number": 9,
-      "state": "Open",
-      "head": "f1591c627dd99e53a2df64afb9dc89549dc82d64",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
-      ]
+      "state": "Merged"
     },
     {
       "repo": "Danm72/home-assistant-automation-suggestions",
@@ -867,7 +845,7 @@
       "head": "09257c7f2c3718f972f251ab558bf098d8aabe01",
       "comments": 2,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -883,7 +861,7 @@
       "head": "0e0cda516f1b15eae0509b5e92e9a8c0834e8c72",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1148,7 +1126,7 @@
       "head": "20b94a09195905aabdbabf2b590db71be14ee12d",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1611,7 +1589,7 @@
       "number": 383,
       "state": "Open",
       "head": "62dcfc73d7cfae3894ae5c2d0ee4930fa8e88dd0",
-      "comments": 0,
+      "comments": 1,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
@@ -1619,7 +1597,8 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "failure",
+        "success"
       ]
     },
     {

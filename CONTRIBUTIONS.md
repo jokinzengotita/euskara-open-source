@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-22** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 97 |
-| Open | 77 |
+| Merged | 99 |
+| Open | 75 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -25,6 +25,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [custom-components/places](https://github.com/custom-components/places) | [#598](https://github.com/custom-components/places/pull/598), [#599](https://github.com/custom-components/places/pull/599) |
 | [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) | [#451](https://github.com/custom-components/remote_homeassistant/pull/451) |
+| [Cyrelion/unifi-network-monitor](https://github.com/Cyrelion/unifi-network-monitor) | [#8](https://github.com/Cyrelion/unifi-network-monitor/pull/8), [#9](https://github.com/Cyrelion/unifi-network-monitor/pull/9) |
 | [domidyon/roborock-vacuum-map-card](https://github.com/domidyon/roborock-vacuum-map-card) | [#30](https://github.com/domidyon/roborock-vacuum-map-card/pull/30) |
 | [EuleMitKeule/device-tools](https://github.com/EuleMitKeule/device-tools) | [#101](https://github.com/EuleMitKeule/device-tools/pull/101) |
 | [exeldro/obs-3d-effect](https://github.com/exeldro/obs-3d-effect) | [#26](https://github.com/exeldro/obs-3d-effect/pull/26) |
@@ -92,7 +93,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
 | [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |
 | [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
-| [Cyrelion/unifi-network-monitor](https://github.com/Cyrelion/unifi-network-monitor) | [#8](https://github.com/Cyrelion/unifi-network-monitor/pull/8), [#9](https://github.com/Cyrelion/unifi-network-monitor/pull/9) |
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
