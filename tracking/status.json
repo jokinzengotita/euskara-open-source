@@ -4,12 +4,18 @@
     {
       "repo": "aavdberg/ha-petkit",
       "number": 192,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "aavdberg/ha-petkit",
       "number": 193,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "absent42/Aqara-Advanced-Lighting",
@@ -46,12 +52,19 @@
     {
       "repo": "adelmonte/victoria-launcher",
       "number": 244,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "alexpfau/calendar-card-pro",
       "number": 1374,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "AlexxIT/SonoffLAN",
@@ -120,12 +133,18 @@
     {
       "repo": "AlexxIT/WebRTC",
       "number": 994,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "AlexxIT/WebRTC",
       "number": 995,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "AlexxIT/XiaomiGateway3",
@@ -194,17 +213,27 @@
     {
       "repo": "Anrolosia/ha-webauthn-mfa",
       "number": 48,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "Anrolosia/ha-webauthn-mfa",
       "number": 49,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "bastgau/ha-pi-hole-v6",
       "number": 263,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "blakeblackshear/frigate-hass-integration",
@@ -337,37 +366,58 @@
     {
       "repo": "custom-components/ble_monitor",
       "number": 1649,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "custom-components/ble_monitor",
       "number": 1650,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "custom-components/places",
       "number": 598,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "custom-components/places",
       "number": 599,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "custom-components/remote_homeassistant",
       "number": 451,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "Cyrelion/unifi-network-monitor",
       "number": 8,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "Cyrelion/unifi-network-monitor",
       "number": 9,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "Danm72/home-assistant-automation-suggestions",
@@ -404,7 +454,10 @@
     {
       "repo": "domidyon/roborock-vacuum-map-card",
       "number": 30,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "dummylabs/thewatchman",
@@ -441,157 +494,251 @@
     {
       "repo": "EuleMitKeule/device-tools",
       "number": 101,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-3d-effect",
       "number": 26,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-audio-monitor",
       "number": 117,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-audio-monitor",
       "number": 118,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-downstream-keyer",
       "number": 72,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-draw",
       "number": 44,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-draw",
       "number": 45,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-move-transition",
       "number": 297,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-move-transition",
       "number": 298,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-record-rename",
       "number": 10,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-record-rename",
       "number": 11,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-replay-source",
       "number": 86,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-scene-collection-manager",
       "number": 20,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-scene-collection-manager",
       "number": 21,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-scene-notes-dock",
       "number": 18,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-scene-notes-dock",
       "number": 19,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-source-clone",
       "number": 46,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-clone",
       "number": 47,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-source-copy",
       "number": 25,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-dock",
       "number": 43,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-dock",
       "number": 44,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-source-profiler",
       "number": 24,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-profiler",
       "number": 25,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-source-record",
       "number": 206,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-source-record",
       "number": 207,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-switcher",
       "number": 27,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-source-switcher",
       "number": 28,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "exeldro/obs-transition-table",
       "number": 36,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "exeldro/obs-transition-table",
       "number": 37,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "fablabnbg/inkscape-silhouette",
       "number": 425,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "fablabnbg/inkscape-silhouette",
       "number": 426,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "FiniteSingularity/obs-advanced-masks",
@@ -724,22 +871,34 @@
     {
       "repo": "francois-le-ko4la/lovelace-entity-progress-card",
       "number": 159,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "francois-le-ko4la/lovelace-entity-progress-card",
       "number": 160,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "FuzzyMistborn/YourDAV",
       "number": 132,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "FuzzyMistborn/YourDAV",
       "number": 133,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "Gh61/lovelace-hue-like-light-card",
@@ -765,22 +924,34 @@
     {
       "repo": "hiall-fyi/tado_ce",
       "number": 435,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "hiall-fyi/tado_ce",
       "number": 437,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "jhansche/ha-birdbuddy",
       "number": 123,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "jhansche/ha-birdbuddy",
       "number": 124,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "jlvcm/ha-actualbudget",
@@ -898,12 +1069,18 @@
     {
       "repo": "KartoffelToby/better_thermostat",
       "number": 3136,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "KartoffelToby/better_thermostat",
       "number": 3137,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "kvj/hass_openwrt",
@@ -940,17 +1117,26 @@
     {
       "repo": "leikoilja/ha-google-home",
       "number": 1323,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "lissy93/dashy",
       "number": 2467,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "lissy93/dashy",
       "number": 2468,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "lunarok/ha-circadian-layers",
@@ -971,12 +1157,18 @@
     {
       "repo": "luuquangvu/blueprints-updater",
       "number": 286,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "M-Igashi/mp3rgain",
       "number": 518,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
@@ -991,7 +1183,10 @@
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
       "number": 8418,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
@@ -1001,27 +1196,42 @@
     {
       "repo": "mampfes/hacs_waste_collection_schedule",
       "number": 8420,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "martindell/ha-entity-notes",
       "number": 59,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "martindell/ha-entity-notes",
       "number": 60,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "mayerwin/HA-Merge-Sensor-History",
       "number": 32,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "mayerwin/HA-Merge-Sensor-History",
       "number": 33,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "MindFreeze/ha-sankey-chart",
@@ -1063,37 +1273,58 @@
     {
       "repo": "mjcumming/wiim",
       "number": 347,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "mjcumming/wiim",
       "number": 348,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "moralmunky/Home-Assistant-Mail-And-Packages",
       "number": 1636,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "natekspencer/ha-bedjet",
       "number": 85,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "natekspencer/ha-bedjet",
       "number": 86,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "natekspencer/ha-pura",
       "number": 207,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "natekspencer/ha-pura",
       "number": 208,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "Nerivec/zigbee2mqtt-windfront",
@@ -1274,7 +1505,10 @@
     {
       "repo": "pkissling/clock-weather-card",
       "number": 948,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "Pouzor/homelable-hacs",
@@ -1343,22 +1577,34 @@
     {
       "repo": "raetha/ha-dockhand",
       "number": 138,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "RAR/ha-aqara-fp400",
       "number": 38,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "RAR/ha-aqara-fp400",
       "number": 39,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "roquerodrigo/ha-xiaomi-vacuum",
       "number": 222,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "royshil/obs-localvocal",
@@ -1427,7 +1673,10 @@
     {
       "repo": "Shaffer-Softworks/hyperhdr-ha",
       "number": 145,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "siku2/hass-dingz",
@@ -1464,7 +1713,11 @@
     {
       "repo": "slashback100/presence_simulation",
       "number": 235,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "SoerenKaiser99/parcel_tracker",
@@ -1501,12 +1754,18 @@
     {
       "repo": "stefgo/ha-crowdsec-integration",
       "number": 43,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "stefgo/ha-crowdsec-integration",
       "number": 44,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "tailgatelabs/ha-kuma-push",
@@ -1543,22 +1802,34 @@
     {
       "repo": "thomasloven/hass-browser_mod",
       "number": 1447,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "thomasloven/hass-browser_mod",
       "number": 1448,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "timmaurice/lovelace-rss-accordion",
       "number": 94,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "timmaurice/lovelace-rss-accordion",
       "number": 95,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "TimSoethout/goodwe-sems-home-assistant",
@@ -1580,37 +1851,59 @@
     {
       "repo": "tronikos/nest_legacy",
       "number": 124,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "tronikos/nest_legacy",
       "number": 125,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "twrecked/hass-virtual",
       "number": 192,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "univrsal/input-overlay",
       "number": 561,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "univrsal/input-overlay",
       "number": 562,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "univrsal/tuna",
       "number": 252,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "univrsal/tuna",
       "number": 253,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "uvejota/homeassistant-edata",
@@ -1681,12 +1974,18 @@
     {
       "repo": "vemboy200/ha-ecovacs-winbot",
       "number": 15,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "vemboy200/ha-ecovacs-winbot",
       "number": 16,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     },
     {
       "repo": "willsanderson/Hemma",
@@ -1701,17 +2000,27 @@
     {
       "repo": "willsanderson/Hemma",
       "number": 123,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
+      ]
     },
     {
       "repo": "wittypluck/ha-unifi-network",
       "number": 22,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
     },
     {
       "repo": "wittypluck/ha-unifi-network",
       "number": 23,
-      "state": "Merged"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
     }
   ]
 }
