@@ -2,6 +2,8 @@
 
 **Software librea, euskaraz ere. · Software libre, también en euskera. · Open-source software, in Basque too.**
 
+[Lanaren adibideak · Casos prácticos · Case studies](CASE_STUDIES.md) · [Ekarpenak · Contribuciones · Contributions](CONTRIBUTIONS.md) · [Parte hartu · Colabora · Contribute](CONTRIBUTING.md)
+
 ## Euskara
 
 Euskara Open Source software librean euskararen presentzia handitzeko proiektu pertsonala da. Home Assistant, norberak ostatatutako zerbitzuak eta beste tresna erabilgarri batzuk euskaraz erabiltzeko aukera zabaldu nahi du.

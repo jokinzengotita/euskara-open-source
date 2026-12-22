@@ -43,7 +43,7 @@ class TrackerTests(unittest.TestCase):
                 'title': 'Add Basque translation', 'state': 'closed', 'merged': True}
         def get(path, *args): return [] if path.endswith('/files') else data
         self.assertEqual(inspect('foo/bar', 1, get, automatic=True),
-                         {'repo': 'Foo/Bar', 'number': 1, 'state': 'Merged'})
+                         {'repo': 'Foo/Bar', 'number': 1, 'state': 'Merged', 'title_languages': ['eu']})
         for field, value in (('title', 'Fix crash'), ('user', {'login': 'other'}),
                              ('base', {'repo': {'private': True, 'full_name': 'Foo/Bar'}}),
                              ('base', {'repo': {'private': False, 'full_name': 'Wrong/Bar'}})):

@@ -26,3 +26,16 @@ class SiteTests(unittest.TestCase):
                 self.assertRaises(ValueError,site.build,r,out)
                 (r/'brand/logo.svg').write_bytes(b'changed');self.assertRaises(ValueError,site.build,r,r/'out2')
                 (r/'brand/logo.svg').unlink();(r/'brand/logo.svg').symlink_to(r/'README.md');self.assertRaises(ValueError,site.build,r,r/'out3')
+
+class CoverageTest(unittest.TestCase):
+    def test_title_counts(self):
+        from build_site import coverage
+        from track_contributions import title_languages
+        self.assertEqual(title_languages('Basque and Spanish'), ['eu', 'es'])
+        self.assertEqual(title_languages('Euskara'), ['eu'])
+        self.assertEqual(title_languages('Fix bug'), [])
+        item = dict(repo='A/B', state='Merged', title_languages=['eu','es'])
+        rows = [item, dict(item, repo='a/b', title_languages=['es']), dict(item, state='Open')]
+        self.assertEqual(coverage(dict(prs=rows)), [1,1,2])
+        del item['title_languages']
+        self.assertEqual(coverage(dict(prs=rows)), [1])

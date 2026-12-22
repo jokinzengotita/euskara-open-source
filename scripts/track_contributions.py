@@ -110,6 +110,8 @@ def inspect(repo, number, get=api, *, automatic=False):
                 raise NotLocalization(f'No sufficiently clear EU/ES localization signal: {repo}#{number}')
         repo = canonical
     row = {'repo': repo, 'number': number, 'state': state}
+    if state == 'Merged':
+        row['title_languages'] = title_languages(p.get('title') or '')
     if state != 'Open':
         return row
     sha = p.get('head', {}).get('sha', '')
@@ -206,6 +208,13 @@ LOCALE_PART = re.compile(r'(?<![A-Za-z0-9])(?:eu(?:[-_]ES)?|es(?:[-_][A-Za-z]{2}
 LOCALE_EXT = {'.json', '.po', '.pot', '.mo', '.ini', '.xml', '.resx', '.ts', '.qm',
               '.yml', '.yaml', '.strings', '.arb', '.ftl', '.properties', '.xlf',
               '.xliff', '.txt', '.md', '.html', '.lang', '.csv'}
+
+
+def title_languages(title):
+    words = {word.lower() for word in LANGUAGE.findall(title)}
+    return [code for code, names in [('eu', {'basque', 'euskara'}),
+                                      ('es', {'spanish', 'castellano'})]
+            if words & names]
 
 
 def automatic_title(title):
