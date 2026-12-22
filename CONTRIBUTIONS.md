@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-21** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-22** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 95 |
-| Open | 79 |
+| Merged | 97 |
+| Open | 77 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -48,6 +48,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [FuzzyMistborn/YourDAV](https://github.com/FuzzyMistborn/YourDAV) | [#132](https://github.com/FuzzyMistborn/YourDAV/pull/132), [#133](https://github.com/FuzzyMistborn/YourDAV/pull/133) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [jhansche/ha-birdbuddy](https://github.com/jhansche/ha-birdbuddy) | [#123](https://github.com/jhansche/ha-birdbuddy/pull/123), [#124](https://github.com/jhansche/ha-birdbuddy/pull/124) |
+| [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
 | [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) | [#1323](https://github.com/leikoilja/ha-google-home/pull/1323) |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [luuquangvu/blueprints-updater](https://github.com/luuquangvu/blueprints-updater) | [#286](https://github.com/luuquangvu/blueprints-updater/pull/286) |
@@ -103,7 +104,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
-| [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
