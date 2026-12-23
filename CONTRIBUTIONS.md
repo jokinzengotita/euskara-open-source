@@ -5,9 +5,9 @@ Status snapshot updated on **2026-12-23** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 102 |
-| Open | 72 |
+| Open | 73 |
 | Closed without merge | 7 |
-| Total | 181 |
+| Total | 182 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -117,6 +117,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
 | [olli-dot-dev/ha-automation-monitor](https://github.com/olli-dot-dev/ha-automation-monitor) | [#8](https://github.com/olli-dot-dev/ha-automation-monitor/pull/8) |
+| [plckr/flightradar-flight-card](https://github.com/plckr/flightradar-flight-card) | [#64](https://github.com/plckr/flightradar-flight-card/pull/64) |
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
 | [psincraian/precios-tur-homeassistant](https://github.com/psincraian/precios-tur-homeassistant) | [#65](https://github.com/psincraian/precios-tur-homeassistant/pull/65), [#66](https://github.com/psincraian/precios-tur-homeassistant/pull/66) |
 | [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) | [#342](https://github.com/royshil/obs-localvocal/pull/342), [#343](https://github.com/royshil/obs-localvocal/pull/343) |

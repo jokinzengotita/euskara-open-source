@@ -904,7 +904,7 @@
       "repo": "Gh61/lovelace-hue-like-light-card",
       "number": 541,
       "state": "Open",
-      "head": "a13903f920cb182b424bbd7281d2a43682aba2b5",
+      "head": "cd3bfc52e7d6ed83e13c80b2993e418006d21a39",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1508,6 +1508,22 @@
       "state": "Merged",
       "title_languages": [
         "eu"
+      ]
+    },
+    {
+      "repo": "plckr/flightradar-flight-card",
+      "number": 64,
+      "state": "Open",
+      "head": "9ecd457f08bf1c70746091087513f317ee54b506",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
