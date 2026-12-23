@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-22** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-23** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 101 |
-| Open | 73 |
+| Merged | 102 |
+| Open | 72 |
 | Closed without merge | 7 |
 | Total | 181 |
 
@@ -71,6 +71,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
 | [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
+| [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
 | [tronikos/nest_legacy](https://github.com/tronikos/nest_legacy) | [#124](https://github.com/tronikos/nest_legacy/pull/124), [#125](https://github.com/tronikos/nest_legacy/pull/125) |
 | [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) | [#192](https://github.com/twrecked/hass-virtual/pull/192) |
 | [univrsal/input-overlay](https://github.com/univrsal/input-overlay) | [#561](https://github.com/univrsal/input-overlay/pull/561), [#562](https://github.com/univrsal/input-overlay/pull/562) |
@@ -123,7 +124,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
-| [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 | [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |
 

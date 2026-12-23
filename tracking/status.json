@@ -1834,18 +1834,9 @@
     {
       "repo": "TimSoethout/goodwe-sems-home-assistant",
       "number": 383,
-      "state": "Open",
-      "head": "62dcfc73d7cfae3894ae5c2d0ee4930fa8e88dd0",
-      "comments": 2,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "failure",
-        "success"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
