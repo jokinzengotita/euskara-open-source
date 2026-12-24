@@ -460,6 +460,23 @@
       ]
     },
     {
+      "repo": "DuarteSantos8/openGym",
+      "number": 1925,
+      "state": "Open",
+      "head": "0be19b676a2e817907423aad55a85496aefe1ed0",
+      "comments": 8,
+      "review_comments": 4,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 7,
+      "review_latest": "2026-12-21T14:32:16Z",
+      "changes_requested": 0,
+      "ci": [
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
       "repo": "dummylabs/thewatchman",
       "number": 355,
       "state": "Open",
@@ -1533,7 +1550,7 @@
       "head": "8d0c16ed365c72e674b8d7e6b2e1da14d56508fa",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1549,7 +1566,7 @@
       "head": "4af1ba5c655290ac276b045a1441eeb71d98e626",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
