@@ -9,6 +9,14 @@ class TrackerTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 allowlist(md)
 
+    def test_opengym_only_listed_localization(self):
+        url = 'https://github.com/DuarteSantos8/openGym/pull/'
+        self.assertEqual(allowlist(url + '1925'), [('DuarteSantos8/openGym', 1925)])
+        with self.assertRaises(ValueError):
+            allowlist(url + '1665')
+        items = [{'html_url': url + n, 'title': 'Add Basque translation', 'user': {'login': 'jokinzengotita'}} for n in ('1925', '1665')]
+        self.assertEqual(discovery_candidates(items, [], automatic=True), [('duartesantos8/opengym', 1925)])
+
     def test_render_roundtrip(self):
         rows = [{'repo': 'Foo/Bar', 'number': 1, 'state': 'Merged'}, {'repo': 'Foo/Bar', 'number': 2, 'state': 'Open'}]
         md = render(rows, '2026-12-13')
