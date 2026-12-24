@@ -5,9 +5,9 @@ Status snapshot updated on **2026-12-24** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 102 |
-| Open | 74 |
+| Open | 80 |
 | Closed without merge | 7 |
-| Total | 183 |
+| Total | 189 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -103,6 +103,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
 | [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
 | [jlvcm/ha-actualbudget](https://github.com/jlvcm/ha-actualbudget) | [#71](https://github.com/jlvcm/ha-actualbudget/pull/71), [#72](https://github.com/jlvcm/ha-actualbudget/pull/72) |
+| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#2](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/2), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
