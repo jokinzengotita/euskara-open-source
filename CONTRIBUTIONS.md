@@ -1,13 +1,13 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-23** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-24** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
 | Merged | 102 |
-| Open | 73 |
+| Open | 74 |
 | Closed without merge | 7 |
-| Total | 182 |
+| Total | 183 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -95,6 +95,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
 | [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
+| [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | [#1925](https://github.com/DuarteSantos8/openGym/pull/1925) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |

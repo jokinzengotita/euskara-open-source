@@ -18,12 +18,21 @@ OWNER = 'jokinzengotita'
 STATES = ('Merged', 'Open', 'Closed without merge')
 PR_RE = re.compile(r'https://github\.com/([A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+)/pull/([1-9][0-9]*)\b')
 API = 'https://api.github.com'
+# openGym is development work and stays out, except these localization PRs.
+OPENGYM_LOCALIZATION = {('duartesantos8/opengym', 1925)}
+
+
+def excluded(repo, number):
+    repo = repo.lower()
+    if repo.split('/')[0] == OWNER:
+        return True
+    return 'opengym' in repo and (repo, number) not in OPENGYM_LOCALIZATION
 
 
 def allowlist(md):
     found = PR_RE.findall(md)
     keys = [(repo.lower(), int(n)) for repo, n in found]
-    if not keys or len(keys) != len(set(keys)) or any('opengym' in repo or repo.split('/')[0] == OWNER for repo, n in keys):
+    if not keys or len(keys) != len(set(keys)) or any(excluded(repo, n) for repo, n in keys):
         raise ValueError('Empty, duplicate, or excluded PR in register')
     return sorted(((repo, int(n)) for repo, n in found), key=lambda x: (x[0].lower(), x[1]))
 
@@ -248,7 +257,7 @@ def discovery_candidates(items, refs, *, automatic=False):
         if not match or (item.get('user') or {}).get('login', '').lower() != OWNER:
             continue
         repo, n = match.group(1), int(match.group(2))
-        if (repo.lower(), n) in approved or 'opengym' in repo.lower() or repo.lower().startswith(OWNER + '/'):
+        if (repo.lower(), n) in approved or excluded(repo, n):
             continue
         if not automatic and not (LANGUAGE.search(item.get('title', '')) or LOCALIZATION.search(item.get('title', '')) or LOCALE_PART.search(item.get('title', ''))):
             continue
