@@ -1,13 +1,13 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-24** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-25** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 102 |
-| Open | 80 |
+| Merged | 103 |
+| Open | 85 |
 | Closed without merge | 7 |
-| Total | 189 |
+| Total | 195 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -62,6 +62,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
 | [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
+| [olli-dot-dev/ha-automation-monitor](https://github.com/olli-dot-dev/ha-automation-monitor) | [#8](https://github.com/olli-dot-dev/ha-automation-monitor/pull/8) |
 | [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) | [#948](https://github.com/pkissling/clock-weather-card/pull/948) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
 | [RAR/ha-aqara-fp400](https://github.com/RAR/ha-aqara-fp400) | [#38](https://github.com/RAR/ha-aqara-fp400/pull/38), [#39](https://github.com/RAR/ha-aqara-fp400/pull/39) |
@@ -85,6 +86,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | Repository | Pull requests |
 |---|---|
 | [absent42/Aqara-Advanced-Lighting](https://github.com/absent42/Aqara-Advanced-Lighting) | [#125](https://github.com/absent42/Aqara-Advanced-Lighting/pull/125), [#126](https://github.com/absent42/Aqara-Advanced-Lighting/pull/126) |
+| [agittins/bermuda](https://github.com/agittins/bermuda) | [#937](https://github.com/agittins/bermuda/pull/937), [#938](https://github.com/agittins/bermuda/pull/938) |
 | [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
@@ -94,6 +96,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
 | [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |
+| [danielkaldheim/ha_airstage](https://github.com/danielkaldheim/ha_airstage) | [#151](https://github.com/danielkaldheim/ha_airstage/pull/151), [#152](https://github.com/danielkaldheim/ha_airstage/pull/152) |
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | [#1925](https://github.com/DuarteSantos8/openGym/pull/1925) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
@@ -109,16 +112,17 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
+| [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
 | [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) | [#398](https://github.com/NicoIIT/ha-ble-adv/pull/398) |
+| [nicufarmache/lovelace-big-slider-card](https://github.com/nicufarmache/lovelace-big-slider-card) | [#85](https://github.com/nicufarmache/lovelace-big-slider-card/pull/85) |
 | [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) | [#1542](https://github.com/nielsfaber/alarmo/pull/1542) |
 | [nimroddolev/chime_tts](https://github.com/nimroddolev/chime_tts) | [#384](https://github.com/nimroddolev/chime_tts/pull/384) |
 | [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
-| [olli-dot-dev/ha-automation-monitor](https://github.com/olli-dot-dev/ha-automation-monitor) | [#8](https://github.com/olli-dot-dev/ha-automation-monitor/pull/8) |
 | [plckr/flightradar-flight-card](https://github.com/plckr/flightradar-flight-card) | [#64](https://github.com/plckr/flightradar-flight-card/pull/64) |
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
 | [psincraian/precios-tur-homeassistant](https://github.com/psincraian/precios-tur-homeassistant) | [#65](https://github.com/psincraian/precios-tur-homeassistant/pull/65), [#66](https://github.com/psincraian/precios-tur-homeassistant/pull/66) |

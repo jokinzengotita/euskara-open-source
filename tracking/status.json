@@ -58,6 +58,40 @@
       ]
     },
     {
+      "repo": "agittins/bermuda",
+      "number": 937,
+      "state": "Open",
+      "head": "44fee2c6286a9e1fa4d3a1c94d7046469ea4a9c0",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 1,
+      "review_latest": "2026-12-25T07:50:55Z",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "agittins/bermuda",
+      "number": 938,
+      "state": "Open",
+      "head": "50bdb4e575ec96a2e2186f8fae973cce2afa41ad",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
       "repo": "alexpfau/calendar-card-pro",
       "number": 1374,
       "state": "Merged",
@@ -417,6 +451,38 @@
       "state": "Merged",
       "title_languages": [
         "es"
+      ]
+    },
+    {
+      "repo": "danielkaldheim/ha_airstage",
+      "number": 151,
+      "state": "Open",
+      "head": "83d4716ee8ca1cf36f3221493161b79eb193084f",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "danielkaldheim/ha_airstage",
+      "number": 152,
+      "state": "Open",
+      "head": "6452dc66d2daf1128c168bb00859f1d98180d351",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
@@ -1258,7 +1324,7 @@
       "head": "1ab2c5232292501c739006910e32aca5fd12d091",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1328,6 +1394,22 @@
       "state": "Merged",
       "title_languages": [
         "eu"
+      ]
+    },
+    {
+      "repo": "Mastershort/neonplan3d",
+      "number": 1512,
+      "state": "Open",
+      "head": "aef014e4a264c0fc8bee8c3586a2254d9d2d2c1c",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
@@ -1520,6 +1602,22 @@
       ]
     },
     {
+      "repo": "nicufarmache/lovelace-big-slider-card",
+      "number": 85,
+      "state": "Open",
+      "head": "f0c8fcfb980831cd8e27d80cf773563eab7df4ce",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "nielsfaber/alarmo",
       "number": 1542,
       "state": "Open",
@@ -1602,17 +1700,9 @@
     {
       "repo": "olli-dot-dev/ha-automation-monitor",
       "number": 8,
-      "state": "Open",
-      "head": "93cdab280e540278d086b8d20c1c651807b09f66",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
