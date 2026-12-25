@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-25** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 103 |
-| Open | 85 |
+| Merged | 104 |
+| Open | 84 |
 | Closed without merge | 7 |
 | Total | 195 |
 
@@ -23,6 +23,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
 | [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | [#338](https://github.com/builtbybel/FluentCleaner/pull/338) |
 | [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) | [#1649](https://github.com/custom-components/ble_monitor/pull/1649), [#1650](https://github.com/custom-components/ble_monitor/pull/1650) |
 | [custom-components/places](https://github.com/custom-components/places) | [#598](https://github.com/custom-components/places/pull/598), [#599](https://github.com/custom-components/places/pull/599) |
 | [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) | [#451](https://github.com/custom-components/remote_homeassistant/pull/451) |
@@ -92,7 +93,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | [#338](https://github.com/builtbybel/FluentCleaner/pull/338) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
 | [crandler/CoverAutomatic](https://github.com/crandler/CoverAutomatic) | [#12](https://github.com/crandler/CoverAutomatic/pull/12), [#13](https://github.com/crandler/CoverAutomatic/pull/13) |

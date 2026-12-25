@@ -304,17 +304,9 @@
     {
       "repo": "builtbybel/FluentCleaner",
       "number": 338,
-      "state": "Open",
-      "head": "c355b59d739544b0eb38c4804514b2b956d5bbb5",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "no_checks_reported"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
@@ -1324,7 +1316,7 @@
       "head": "1ab2c5232292501c739006910e32aca5fd12d091",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
