@@ -4,10 +4,10 @@ Status snapshot updated on **2026-12-26** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 106 |
-| Open | 83 |
+| Merged | 107 |
+| Open | 87 |
 | Closed without merge | 8 |
-| Total | 197 |
+| Total | 202 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -52,6 +52,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [jhansche/ha-birdbuddy](https://github.com/jhansche/ha-birdbuddy) | [#123](https://github.com/jhansche/ha-birdbuddy/pull/123), [#124](https://github.com/jhansche/ha-birdbuddy/pull/124) |
 | [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
+| [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha) | [#534](https://github.com/kvanbiesen/bmw-cardata-ha/pull/534) |
 | [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) | [#1323](https://github.com/leikoilja/ha-google-home/pull/1323) |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
 | [luuquangvu/blueprints-updater](https://github.com/luuquangvu/blueprints-updater) | [#286](https://github.com/luuquangvu/blueprints-updater/pull/286) |
@@ -94,6 +95,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
+| [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) | [#944](https://github.com/audiconnect/audi_connect_ha/pull/944), [#945](https://github.com/audiconnect/audi_connect_ha/pull/945) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
 | [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) | [#2748](https://github.com/Clooos/Bubble-Card/pull/2748) |
@@ -132,6 +134,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
+| [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) | [#1217](https://github.com/twrecked/hass-aarlo/pull/1217), [#1218](https://github.com/twrecked/hass-aarlo/pull/1218) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 | [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |
 

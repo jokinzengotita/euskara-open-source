@@ -278,6 +278,40 @@
       ]
     },
     {
+      "repo": "audiconnect/audi_connect_ha",
+      "number": 944,
+      "state": "Open",
+      "head": "90ae51ad05dfb3fe61631466a8822ca79db9735b",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "audiconnect/audi_connect_ha",
+      "number": 945,
+      "state": "Open",
+      "head": "d5e7e95ebab614e234b8637723dfa085e9516dad",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
       "repo": "bastgau/ha-pi-hole-v6",
       "number": 263,
       "state": "Merged",
@@ -1276,6 +1310,14 @@
       ]
     },
     {
+      "repo": "kvanbiesen/bmw-cardata-ha",
+      "number": 534,
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
+    },
+    {
       "repo": "kvj/hass_openwrt",
       "number": 54,
       "state": "Open",
@@ -1539,7 +1581,7 @@
       "repo": "Nerivec/zigbee2mqtt-windfront",
       "number": 743,
       "state": "Open",
-      "head": "20b94a09195905aabdbabf2b590db71be14ee12d",
+      "head": "d64a25f5461ab3ab9650f77ce938540992609968",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -2070,6 +2112,38 @@
       "state": "Merged",
       "title_languages": [
         "es"
+      ]
+    },
+    {
+      "repo": "twrecked/hass-aarlo",
+      "number": 1217,
+      "state": "Open",
+      "head": "262cd2f2bc6f3c2d67445eb495eae63385a046ed",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "twrecked/hass-aarlo",
+      "number": 1218,
+      "state": "Open",
+      "head": "f063d7d3017ab163b225396f63d0e158fc348b99",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
