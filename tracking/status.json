@@ -1649,33 +1649,17 @@
     {
       "repo": "norihiro/obs-text-pthread",
       "number": 74,
-      "state": "Open",
-      "head": "5605fe4e1dd7c1423dea88639bf05ebf6702b1d6",
-      "comments": 3,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
       "repo": "norihiro/obs-text-pthread",
       "number": 75,
-      "state": "Open",
-      "head": "fd287eb03f4e0146ec05e1aaf93021927ef68303",
-      "comments": 3,
-      "review_comments": 1,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 1,
-      "review_latest": "2026-12-14T09:05:09Z",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "es"
       ]
     },
     {

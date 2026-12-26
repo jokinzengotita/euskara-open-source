@@ -4,8 +4,8 @@ Status snapshot updated on **2026-12-26** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 104 |
-| Open | 84 |
+| Merged | 106 |
+| Open | 82 |
 | Closed without merge | 8 |
 | Total | 196 |
 
@@ -63,6 +63,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) | [#1636](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages/pull/1636) |
 | [natekspencer/ha-bedjet](https://github.com/natekspencer/ha-bedjet) | [#85](https://github.com/natekspencer/ha-bedjet/pull/85), [#86](https://github.com/natekspencer/ha-bedjet/pull/86) |
 | [natekspencer/ha-pura](https://github.com/natekspencer/ha-pura) | [#207](https://github.com/natekspencer/ha-pura/pull/207), [#208](https://github.com/natekspencer/ha-pura/pull/208) |
+| [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [olli-dot-dev/ha-automation-monitor](https://github.com/olli-dot-dev/ha-automation-monitor) | [#8](https://github.com/olli-dot-dev/ha-automation-monitor/pull/8) |
 | [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) | [#948](https://github.com/pkissling/clock-weather-card/pull/948) |
 | [raetha/ha-dockhand](https://github.com/raetha/ha-dockhand) | [#138](https://github.com/raetha/ha-dockhand/pull/138) |
@@ -121,7 +122,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [nicufarmache/lovelace-big-slider-card](https://github.com/nicufarmache/lovelace-big-slider-card) | [#85](https://github.com/nicufarmache/lovelace-big-slider-card/pull/85) |
 | [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) | [#1542](https://github.com/nielsfaber/alarmo/pull/1542) |
 | [nimroddolev/chime_tts](https://github.com/nimroddolev/chime_tts) | [#384](https://github.com/nimroddolev/chime_tts/pull/384) |
-| [norihiro/obs-text-pthread](https://github.com/norihiro/obs-text-pthread) | [#74](https://github.com/norihiro/obs-text-pthread/pull/74), [#75](https://github.com/norihiro/obs-text-pthread/pull/75) |
 | [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) | [#139](https://github.com/Olen/home-assistant-openplantbook/pull/139) |
 | [plckr/flightradar-flight-card](https://github.com/plckr/flightradar-flight-card) | [#64](https://github.com/plckr/flightradar-flight-card/pull/64) |
 | [Pouzor/homelable-hacs](https://github.com/Pouzor/homelable-hacs) | [#144](https://github.com/Pouzor/homelable-hacs/pull/144), [#145](https://github.com/Pouzor/homelable-hacs/pull/145) |
