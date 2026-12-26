@@ -1064,7 +1064,7 @@
       "repo": "jokinzengotita-ensayo/euoss-ensayo",
       "number": 1,
       "state": "Open",
-      "head": "50e4d59ad501e464b81c43baeee12aff59549fea",
+      "head": "27140f5cdf90c1120becf32e39349deff5a81a55",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1079,18 +1079,7 @@
     {
       "repo": "jokinzengotita-ensayo/euoss-ensayo",
       "number": 2,
-      "state": "Open",
-      "head": "543d11ae89decf4dbdf8c7398f15ffe889be1bdd",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "no_checks_reported"
-      ]
+      "state": "Closed without merge"
     },
     {
       "repo": "jokinzengotita-ensayo/euoss-ensayo",
@@ -1145,6 +1134,22 @@
       "number": 6,
       "state": "Open",
       "head": "441d1ef968afc7cca1ccb5a221f5d3b8be9956a4",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "jokinzengotita-ensayo/euoss-ensayo",
+      "number": 7,
+      "state": "Open",
+      "head": "6b3dbf35c4289fba427f530126a8d7b4e07a7c97",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",

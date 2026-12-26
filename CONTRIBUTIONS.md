@@ -1,13 +1,13 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-25** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-26** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
 | Merged | 104 |
 | Open | 84 |
-| Closed without merge | 7 |
-| Total | 195 |
+| Closed without merge | 8 |
+| Total | 196 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -106,7 +106,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
 | [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
 | [jlvcm/ha-actualbudget](https://github.com/jlvcm/ha-actualbudget) | [#71](https://github.com/jlvcm/ha-actualbudget/pull/71), [#72](https://github.com/jlvcm/ha-actualbudget/pull/72) |
-| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#2](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/2), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6) |
+| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6), [#7](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/7) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
@@ -139,6 +139,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | Repository | Pull requests |
 |---|---|
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#434](https://github.com/hiall-fyi/tado_ce/pull/434) |
+| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#2](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/2) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
