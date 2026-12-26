@@ -92,6 +92,23 @@
       ]
     },
     {
+      "repo": "AlexandrErohin/home-assistant-tplink-router",
+      "number": 492,
+      "state": "Open",
+      "head": "84fcd920eaba0697cf5211f48a88840ea59f1840",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
       "repo": "alexpfau/calendar-card-pro",
       "number": 1374,
       "state": "Merged",

@@ -5,9 +5,9 @@ Status snapshot updated on **2026-12-26** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 106 |
-| Open | 82 |
+| Open | 83 |
 | Closed without merge | 8 |
-| Total | 196 |
+| Total | 197 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -89,6 +89,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 |---|---|
 | [absent42/Aqara-Advanced-Lighting](https://github.com/absent42/Aqara-Advanced-Lighting) | [#125](https://github.com/absent42/Aqara-Advanced-Lighting/pull/125), [#126](https://github.com/absent42/Aqara-Advanced-Lighting/pull/126) |
 | [agittins/bermuda](https://github.com/agittins/bermuda) | [#937](https://github.com/agittins/bermuda/pull/937), [#938](https://github.com/agittins/bermuda/pull/938) |
+| [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) | [#492](https://github.com/AlexandrErohin/home-assistant-tplink-router/pull/492) |
 | [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
