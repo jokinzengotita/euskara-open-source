@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-26** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-27** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 107 |
-| Open | 87 |
+| Merged | 109 |
+| Open | 85 |
 | Closed without merge | 8 |
 | Total | 202 |
 
@@ -72,6 +72,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [roquerodrigo/ha-xiaomi-vacuum](https://github.com/roquerodrigo/ha-xiaomi-vacuum) | [#222](https://github.com/roquerodrigo/ha-xiaomi-vacuum/pull/222) |
 | [Shaffer-Softworks/hyperhdr-ha](https://github.com/Shaffer-Softworks/hyperhdr-ha) | [#145](https://github.com/Shaffer-Softworks/hyperhdr-ha/pull/145) |
 | [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) | [#235](https://github.com/slashback100/presence_simulation/pull/235) |
+| [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [stefgo/ha-crowdsec-integration](https://github.com/stefgo/ha-crowdsec-integration) | [#43](https://github.com/stefgo/ha-crowdsec-integration/pull/43), [#44](https://github.com/stefgo/ha-crowdsec-integration/pull/44) |
 | [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
@@ -132,7 +133,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) | [#342](https://github.com/royshil/obs-localvocal/pull/342), [#343](https://github.com/royshil/obs-localvocal/pull/343) |
 | [schadom/ha-security-monitor](https://github.com/schadom/ha-security-monitor) | [#22](https://github.com/schadom/ha-security-monitor/pull/22), [#23](https://github.com/schadom/ha-security-monitor/pull/23) |
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
-| [SoerenKaiser99/parcel_tracker](https://github.com/SoerenKaiser99/parcel_tracker) | [#109](https://github.com/SoerenKaiser99/parcel_tracker/pull/109), [#110](https://github.com/SoerenKaiser99/parcel_tracker/pull/110) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
 | [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) | [#1217](https://github.com/twrecked/hass-aarlo/pull/1217), [#1218](https://github.com/twrecked/hass-aarlo/pull/1218) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |

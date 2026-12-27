@@ -1981,33 +1981,17 @@
     {
       "repo": "SoerenKaiser99/parcel_tracker",
       "number": 109,
-      "state": "Open",
-      "head": "a6eac385e092f3af3b1418e4fc17ffdeec0ea3f6",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
       "repo": "SoerenKaiser99/parcel_tracker",
       "number": 110,
-      "state": "Open",
-      "head": "d65d1354cb0701b0db3e41606e292823bbc023c3",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "es"
       ]
     },
     {
