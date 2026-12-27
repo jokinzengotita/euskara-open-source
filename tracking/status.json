@@ -61,8 +61,8 @@
       "repo": "agittins/bermuda",
       "number": 937,
       "state": "Open",
-      "head": "44fee2c6286a9e1fa4d3a1c94d7046469ea4a9c0",
-      "comments": 1,
+      "head": "efca6888c9b6a0f5728070096e50372b990228ec",
+      "comments": 2,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
@@ -78,8 +78,8 @@
       "repo": "agittins/bermuda",
       "number": 938,
       "state": "Open",
-      "head": "50bdb4e575ec96a2e2186f8fae973cce2afa41ad",
-      "comments": 1,
+      "head": "635a96cbcc8e030271bb871481e95dfdfefd0351",
+      "comments": 2,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
@@ -1377,7 +1377,7 @@
       "repo": "lunarok/ha-circadian-layers",
       "number": 36,
       "state": "Open",
-      "head": "1ab2c5232292501c739006910e32aca5fd12d091",
+      "head": "77aa413b1f3cf6e5040b3827b3e8425f30069e83",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1976,6 +1976,22 @@
       "title_languages": [
         "eu",
         "es"
+      ]
+    },
+    {
+      "repo": "snazzybean/roommind",
+      "number": 713,
+      "state": "Open",
+      "head": "75d6164feb4dcf0ec7fd0644a8fcbced5c03f41c",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
