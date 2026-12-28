@@ -4,10 +4,10 @@ Status snapshot updated on **2026-12-28** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 109 |
-| Open | 86 |
+| Merged | 113 |
+| Open | 83 |
 | Closed without merge | 10 |
-| Total | 205 |
+| Total | 206 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -19,8 +19,10 @@ The register retains previously tracked PRs and automatically adds public Basque
 |---|---|
 | [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
 | [adelmonte/victoria-launcher](https://github.com/adelmonte/victoria-launcher) | [#244](https://github.com/adelmonte/victoria-launcher/pull/244) |
+| [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) | [#492](https://github.com/AlexandrErohin/home-assistant-tplink-router/pull/492) |
 | [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
+| [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |
 | [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) | [#263](https://github.com/bastgau/ha-pi-hole-v6/pull/263) |
 | [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | [#338](https://github.com/builtbybel/FluentCleaner/pull/338) |
@@ -55,6 +57,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha) | [#534](https://github.com/kvanbiesen/bmw-cardata-ha/pull/534) |
 | [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) | [#1323](https://github.com/leikoilja/ha-google-home/pull/1323) |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | [#2467](https://github.com/lissy93/dashy/pull/2467), [#2468](https://github.com/lissy93/dashy/pull/2468) |
+| [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [luuquangvu/blueprints-updater](https://github.com/luuquangvu/blueprints-updater) | [#286](https://github.com/luuquangvu/blueprints-updater/pull/286) |
 | [M-Igashi/mp3rgain](https://github.com/M-Igashi/mp3rgain) | [#518](https://github.com/M-Igashi/mp3rgain/pull/518) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8418](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8418), [#8420](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8420) |
@@ -91,10 +94,8 @@ The register retains previously tracked PRs and automatically adds public Basque
 |---|---|
 | [absent42/Aqara-Advanced-Lighting](https://github.com/absent42/Aqara-Advanced-Lighting) | [#125](https://github.com/absent42/Aqara-Advanced-Lighting/pull/125), [#126](https://github.com/absent42/Aqara-Advanced-Lighting/pull/126) |
 | [agittins/bermuda](https://github.com/agittins/bermuda) | [#937](https://github.com/agittins/bermuda/pull/937), [#938](https://github.com/agittins/bermuda/pull/938) |
-| [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) | [#492](https://github.com/AlexandrErohin/home-assistant-tplink-router/pull/492) |
 | [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
-| [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) | [#944](https://github.com/audiconnect/audi_connect_ha/pull/944), [#945](https://github.com/audiconnect/audi_connect_ha/pull/945) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
@@ -115,9 +116,9 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
-| [lunarok/ha-circadian-layers](https://github.com/lunarok/ha-circadian-layers) | [#36](https://github.com/lunarok/ha-circadian-layers/pull/36) |
 | [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
+| [mm98/ha-entity-range-slider](https://github.com/mm98/ha-entity-range-slider) | [#10](https://github.com/mm98/ha-entity-range-slider/pull/10) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [netadmindave/ha-proxmox-monitor](https://github.com/netadmindave/ha-proxmox-monitor) | [#1](https://github.com/netadmindave/ha-proxmox-monitor/pull/1), [#2](https://github.com/netadmindave/ha-proxmox-monitor/pull/2) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
