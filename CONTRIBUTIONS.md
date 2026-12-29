@@ -1,13 +1,13 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-28** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-29** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 113 |
+| Merged | 115 |
 | Open | 83 |
 | Closed without merge | 10 |
-| Total | 206 |
+| Total | 208 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -20,7 +20,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [aavdberg/ha-petkit](https://github.com/aavdberg/ha-petkit) | [#192](https://github.com/aavdberg/ha-petkit/pull/192), [#193](https://github.com/aavdberg/ha-petkit/pull/193) |
 | [adelmonte/victoria-launcher](https://github.com/adelmonte/victoria-launcher) | [#244](https://github.com/adelmonte/victoria-launcher/pull/244) |
 | [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) | [#492](https://github.com/AlexandrErohin/home-assistant-tplink-router/pull/492) |
-| [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374) |
+| [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1374](https://github.com/alexpfau/calendar-card-pro/pull/1374), [#1811](https://github.com/alexpfau/calendar-card-pro/pull/1811), [#1812](https://github.com/alexpfau/calendar-card-pro/pull/1812) |
 | [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) | [#994](https://github.com/AlexxIT/WebRTC/pull/994), [#995](https://github.com/AlexxIT/WebRTC/pull/995) |
 | [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) | [#1806](https://github.com/AlexxIT/XiaomiGateway3/pull/1806), [#1807](https://github.com/AlexxIT/XiaomiGateway3/pull/1807) |
 | [Anrolosia/ha-webauthn-mfa](https://github.com/Anrolosia/ha-webauthn-mfa) | [#48](https://github.com/Anrolosia/ha-webauthn-mfa/pull/48), [#49](https://github.com/Anrolosia/ha-webauthn-mfa/pull/49) |

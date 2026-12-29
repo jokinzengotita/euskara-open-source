@@ -109,6 +109,22 @@
       ]
     },
     {
+      "repo": "alexpfau/calendar-card-pro",
+      "number": 1811,
+      "state": "Merged",
+      "title_languages": [
+        "es"
+      ]
+    },
+    {
+      "repo": "alexpfau/calendar-card-pro",
+      "number": 1812,
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
+    },
+    {
       "repo": "AlexxIT/SonoffLAN",
       "number": 1964,
       "state": "Open",
@@ -1068,10 +1084,10 @@
       "repo": "jokinzengotita-ensayo/euoss-ensayo",
       "number": 1,
       "state": "Open",
-      "head": "27140f5cdf90c1120becf32e39349deff5a81a55",
+      "head": "ec2772c507d72b824dc82c56e67c027ceaaefa1b",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1545,7 +1561,7 @@
       "head": "d64a25f5461ab3ab9650f77ce938540992609968",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1946,7 +1962,7 @@
       "head": "75d6164feb4dcf0ec7fd0644a8fcbced5c03f41c",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
