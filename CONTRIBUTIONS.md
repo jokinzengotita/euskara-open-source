@@ -4,10 +4,10 @@ Status snapshot updated on **2026-12-30** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 117 |
-| Open | 83 |
+| Merged | 119 |
+| Open | 84 |
 | Closed without merge | 10 |
-| Total | 210 |
+| Total | 213 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -36,6 +36,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [exeldro/obs-audio-monitor](https://github.com/exeldro/obs-audio-monitor) | [#117](https://github.com/exeldro/obs-audio-monitor/pull/117), [#118](https://github.com/exeldro/obs-audio-monitor/pull/118) |
 | [exeldro/obs-downstream-keyer](https://github.com/exeldro/obs-downstream-keyer) | [#72](https://github.com/exeldro/obs-downstream-keyer/pull/72) |
 | [exeldro/obs-draw](https://github.com/exeldro/obs-draw) | [#44](https://github.com/exeldro/obs-draw/pull/44), [#45](https://github.com/exeldro/obs-draw/pull/45) |
+| [exeldro/obs-freeze-filter](https://github.com/exeldro/obs-freeze-filter) | [#16](https://github.com/exeldro/obs-freeze-filter/pull/16), [#17](https://github.com/exeldro/obs-freeze-filter/pull/17) |
 | [exeldro/obs-move-transition](https://github.com/exeldro/obs-move-transition) | [#297](https://github.com/exeldro/obs-move-transition/pull/297), [#298](https://github.com/exeldro/obs-move-transition/pull/298) |
 | [exeldro/obs-record-rename](https://github.com/exeldro/obs-record-rename) | [#10](https://github.com/exeldro/obs-record-rename/pull/10), [#11](https://github.com/exeldro/obs-record-rename/pull/11) |
 | [exeldro/obs-replay-source](https://github.com/exeldro/obs-replay-source) | [#86](https://github.com/exeldro/obs-replay-source/pull/86) |
@@ -94,6 +95,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 |---|---|
 | [absent42/Aqara-Advanced-Lighting](https://github.com/absent42/Aqara-Advanced-Lighting) | [#125](https://github.com/absent42/Aqara-Advanced-Lighting/pull/125), [#126](https://github.com/absent42/Aqara-Advanced-Lighting/pull/126) |
 | [agittins/bermuda](https://github.com/agittins/bermuda) | [#937](https://github.com/agittins/bermuda/pull/937), [#938](https://github.com/agittins/bermuda/pull/938) |
+| [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | [#1841](https://github.com/alexpfau/calendar-card-pro/pull/1841) |
 | [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
 | [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) | [#944](https://github.com/audiconnect/audi_connect_ha/pull/944), [#945](https://github.com/audiconnect/audi_connect_ha/pull/945) |
@@ -105,7 +107,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | [#1925](https://github.com/DuarteSantos8/openGym/pull/1925) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
-| [exeldro/obs-freeze-filter](https://github.com/exeldro/obs-freeze-filter) | [#16](https://github.com/exeldro/obs-freeze-filter/pull/16), [#17](https://github.com/exeldro/obs-freeze-filter/pull/17) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |
@@ -117,6 +118,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | [#2523](https://github.com/lissy93/dashy/pull/2523), [#2524](https://github.com/lissy93/dashy/pull/2524) |
 | [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [mm98/ha-entity-range-slider](https://github.com/mm98/ha-entity-range-slider) | [#10](https://github.com/mm98/ha-entity-range-slider/pull/10) |

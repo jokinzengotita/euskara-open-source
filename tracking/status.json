@@ -125,6 +125,22 @@
       ]
     },
     {
+      "repo": "alexpfau/calendar-card-pro",
+      "number": 1841,
+      "state": "Open",
+      "head": "deb5882394a80b35032c80df105b99d16df04695",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "success"
+      ]
+    },
+    {
       "repo": "AlexxIT/SonoffLAN",
       "number": 1964,
       "state": "Open",
@@ -646,33 +662,17 @@
     {
       "repo": "exeldro/obs-freeze-filter",
       "number": 16,
-      "state": "Open",
-      "head": "ae50dce333db639cbdf87f888c47a6a48be20ea3",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "es"
       ]
     },
     {
       "repo": "exeldro/obs-freeze-filter",
       "number": 17,
-      "state": "Open",
-      "head": "a27b8cd28f5047b04aa285d0be54a8c1790cae30",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
@@ -1375,6 +1375,40 @@
       ]
     },
     {
+      "repo": "lissy93/dashy",
+      "number": 2523,
+      "state": "Open",
+      "head": "8b00b7e31f1c6324fd617ef97269060380e0b136",
+      "comments": 2,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
+      "repo": "lissy93/dashy",
+      "number": 2524,
+      "state": "Open",
+      "head": "f49e8c59b6468db0fa8eaa137c96e4f660e7854d",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "neutral_or_skipped",
+        "success"
+      ]
+    },
+    {
       "repo": "lunarok/ha-circadian-layers",
       "number": 36,
       "state": "Merged",
@@ -1593,7 +1627,7 @@
       "head": "d64a25f5461ab3ab9650f77ce938540992609968",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1641,7 +1675,7 @@
       "head": "f61a5e8333c5af554b95e8fbec8a81ad65a0a3e5",
       "comments": 2,
       "review_comments": 2,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 2,
       "review_latest": "2026-12-11T09:52:51Z",
