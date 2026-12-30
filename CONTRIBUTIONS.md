@@ -5,9 +5,9 @@ Status snapshot updated on **2026-12-30** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 117 |
-| Open | 81 |
+| Open | 83 |
 | Closed without merge | 10 |
-| Total | 208 |
+| Total | 210 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -105,6 +105,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [Danm72/home-assistant-automation-suggestions](https://github.com/Danm72/home-assistant-automation-suggestions) | [#24](https://github.com/Danm72/home-assistant-automation-suggestions/pull/24), [#25](https://github.com/Danm72/home-assistant-automation-suggestions/pull/25) |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | [#1925](https://github.com/DuarteSantos8/openGym/pull/1925) |
 | [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) | [#355](https://github.com/dummylabs/thewatchman/pull/355), [#356](https://github.com/dummylabs/thewatchman/pull/356) |
+| [exeldro/obs-freeze-filter](https://github.com/exeldro/obs-freeze-filter) | [#16](https://github.com/exeldro/obs-freeze-filter/pull/16), [#17](https://github.com/exeldro/obs-freeze-filter/pull/17) |
 | [FiniteSingularity/obs-advanced-masks](https://github.com/FiniteSingularity/obs-advanced-masks) | [#118](https://github.com/FiniteSingularity/obs-advanced-masks/pull/118), [#119](https://github.com/FiniteSingularity/obs-advanced-masks/pull/119) |
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |

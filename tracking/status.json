@@ -644,6 +644,38 @@
       ]
     },
     {
+      "repo": "exeldro/obs-freeze-filter",
+      "number": 16,
+      "state": "Open",
+      "head": "ae50dce333db639cbdf87f888c47a6a48be20ea3",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "exeldro/obs-freeze-filter",
+      "number": 17,
+      "state": "Open",
+      "head": "a27b8cd28f5047b04aa285d0be54a8c1790cae30",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
       "repo": "exeldro/obs-move-transition",
       "number": 297,
       "state": "Merged",
@@ -1679,7 +1711,7 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "no_checks_reported"
+        "action_required"
       ]
     },
     {
