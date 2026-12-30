@@ -1087,7 +1087,7 @@
       "head": "ec2772c507d72b824dc82c56e67c027ceaaefa1b",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1561,7 +1561,7 @@
       "head": "d64a25f5461ab3ab9650f77ce938540992609968",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1679,7 +1679,7 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "no_checks_reported"
       ]
     },
     {
@@ -1962,7 +1962,7 @@
       "head": "75d6164feb4dcf0ec7fd0644a8fcbced5c03f41c",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -2268,33 +2268,17 @@
     {
       "repo": "willsanderson/Hemma",
       "number": 138,
-      "state": "Open",
-      "head": "9182fdca6238bd66c21c54dda4386290848a49b7",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "success"
+      "state": "Merged",
+      "title_languages": [
+        "es"
       ]
     },
     {
       "repo": "willsanderson/Hemma",
       "number": 139,
-      "state": "Open",
-      "head": "28baa7b735dc9ab07b24a31f3288bd0c9e8712eb",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "success"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {

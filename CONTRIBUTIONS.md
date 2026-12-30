@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-29** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-30** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 115 |
-| Open | 83 |
+| Merged | 117 |
+| Open | 81 |
 | Closed without merge | 10 |
 | Total | 208 |
 
@@ -85,7 +85,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [univrsal/input-overlay](https://github.com/univrsal/input-overlay) | [#561](https://github.com/univrsal/input-overlay/pull/561), [#562](https://github.com/univrsal/input-overlay/pull/562) |
 | [univrsal/tuna](https://github.com/univrsal/tuna) | [#252](https://github.com/univrsal/tuna/pull/252), [#253](https://github.com/univrsal/tuna/pull/253) |
 | [vemboy200/ha-ecovacs-winbot](https://github.com/vemboy200/ha-ecovacs-winbot) | [#15](https://github.com/vemboy200/ha-ecovacs-winbot/pull/15), [#16](https://github.com/vemboy200/ha-ecovacs-winbot/pull/16) |
-| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#123](https://github.com/willsanderson/Hemma/pull/123) |
+| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#123](https://github.com/willsanderson/Hemma/pull/123), [#138](https://github.com/willsanderson/Hemma/pull/138), [#139](https://github.com/willsanderson/Hemma/pull/139) |
 | [wittypluck/ha-unifi-network](https://github.com/wittypluck/ha-unifi-network) | [#22](https://github.com/wittypluck/ha-unifi-network/pull/22), [#23](https://github.com/wittypluck/ha-unifi-network/pull/23) |
 
 ## Open
@@ -138,7 +138,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) | [#1217](https://github.com/twrecked/hass-aarlo/pull/1217), [#1218](https://github.com/twrecked/hass-aarlo/pull/1218) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 | [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |
-| [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#138](https://github.com/willsanderson/Hemma/pull/138), [#139](https://github.com/willsanderson/Hemma/pull/139) |
 
 ## Closed without merge
 
