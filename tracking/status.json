@@ -1608,7 +1608,7 @@
       "head": "d64a25f5461ab3ab9650f77ce938540992609968",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "conflict",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1732,17 +1732,10 @@
     {
       "repo": "Olen/home-assistant-openplantbook",
       "number": 139,
-      "state": "Open",
-      "head": "31149815ccce9c7f40e54089133bdb42213221e7",
-      "comments": 0,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 0,
-      "review_latest": "",
-      "changes_requested": 0,
-      "ci": [
-        "action_required"
+      "state": "Merged",
+      "title_languages": [
+        "eu",
+        "es"
       ]
     },
     {
