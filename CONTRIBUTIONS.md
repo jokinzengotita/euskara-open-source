@@ -1,12 +1,12 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-30** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2026-12-31** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
 | Merged | 121 |
-| Open | 82 |
-| Closed without merge | 11 |
+| Open | 80 |
+| Closed without merge | 13 |
 | Total | 214 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
@@ -118,7 +118,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | [#2523](https://github.com/lissy93/dashy/pull/2523), [#2524](https://github.com/lissy93/dashy/pull/2524) |
 | [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [mm98/ha-entity-range-slider](https://github.com/mm98/ha-entity-range-slider) | [#10](https://github.com/mm98/ha-entity-range-slider/pull/10) |
@@ -149,6 +148,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) | [#881](https://github.com/AlexxIT/YandexStation/pull/881), [#882](https://github.com/AlexxIT/YandexStation/pull/882) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#434](https://github.com/hiall-fyi/tado_ce/pull/434) |
 | [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#2](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/2) |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | [#2523](https://github.com/lissy93/dashy/pull/2523), [#2524](https://github.com/lissy93/dashy/pull/2524) |
 | [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) | [#8407](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8407), [#8408](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8408), [#8419](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8419) |
 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | [#7583](https://github.com/Mintplex-Labs/anything-llm/pull/7583) |
 | [willsanderson/Hemma](https://github.com/willsanderson/Hemma) | [#115](https://github.com/willsanderson/Hemma/pull/115), [#116](https://github.com/willsanderson/Hemma/pull/116) |
