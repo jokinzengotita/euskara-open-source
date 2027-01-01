@@ -4,10 +4,10 @@ Status snapshot updated on **2027-01-01** using the GitHub API for the explicitl
 
 | Status | PRs |
 |---|---:|
-| Merged | 123 |
-| Open | 78 |
+| Merged | 125 |
+| Open | 87 |
 | Closed without merge | 13 |
-| Total | 214 |
+| Total | 225 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -52,6 +52,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [fablabnbg/inkscape-silhouette](https://github.com/fablabnbg/inkscape-silhouette) | [#425](https://github.com/fablabnbg/inkscape-silhouette/pull/425), [#426](https://github.com/fablabnbg/inkscape-silhouette/pull/426) |
 | [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) | [#159](https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/159), [#160](https://github.com/francois-le-ko4la/lovelace-entity-progress-card/pull/160) |
 | [FuzzyMistborn/YourDAV](https://github.com/FuzzyMistborn/YourDAV) | [#132](https://github.com/FuzzyMistborn/YourDAV/pull/132), [#133](https://github.com/FuzzyMistborn/YourDAV/pull/133) |
+| [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [jhansche/ha-birdbuddy](https://github.com/jhansche/ha-birdbuddy) | [#123](https://github.com/jhansche/ha-birdbuddy/pull/123), [#124](https://github.com/jhansche/ha-birdbuddy/pull/124) |
 | [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
@@ -84,6 +85,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) | [#1447](https://github.com/thomasloven/hass-browser_mod/pull/1447), [#1448](https://github.com/thomasloven/hass-browser_mod/pull/1448) |
 | [timmaurice/lovelace-rss-accordion](https://github.com/timmaurice/lovelace-rss-accordion) | [#94](https://github.com/timmaurice/lovelace-rss-accordion/pull/94), [#95](https://github.com/timmaurice/lovelace-rss-accordion/pull/95) |
 | [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) | [#383](https://github.com/TimSoethout/goodwe-sems-home-assistant/pull/383) |
+| [Tom-Bom-badil/home-assistant_ugreen-nas](https://github.com/Tom-Bom-badil/home-assistant_ugreen-nas) | [#318](https://github.com/Tom-Bom-badil/home-assistant_ugreen-nas/pull/318) |
 | [tronikos/nest_legacy](https://github.com/tronikos/nest_legacy) | [#124](https://github.com/tronikos/nest_legacy/pull/124), [#125](https://github.com/tronikos/nest_legacy/pull/125) |
 | [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) | [#192](https://github.com/twrecked/hass-virtual/pull/192) |
 | [univrsal/input-overlay](https://github.com/univrsal/input-overlay) | [#561](https://github.com/univrsal/input-overlay/pull/561), [#562](https://github.com/univrsal/input-overlay/pull/562) |
@@ -100,6 +102,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [agittins/bermuda](https://github.com/agittins/bermuda) | [#937](https://github.com/agittins/bermuda/pull/937), [#938](https://github.com/agittins/bermuda/pull/938) |
 | [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) | [#1964](https://github.com/AlexxIT/SonoffLAN/pull/1964), [#1969](https://github.com/AlexxIT/SonoffLAN/pull/1969) |
 | [AlexxIT/StreamAssist](https://github.com/AlexxIT/StreamAssist) | [#72](https://github.com/AlexxIT/StreamAssist/pull/72), [#73](https://github.com/AlexxIT/StreamAssist/pull/73) |
+| [amosyuen/ha-tplink-deco](https://github.com/amosyuen/ha-tplink-deco) | [#708](https://github.com/amosyuen/ha-tplink-deco/pull/708), [#709](https://github.com/amosyuen/ha-tplink-deco/pull/709) |
 | [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) | [#944](https://github.com/audiconnect/audi_connect_ha/pull/944), [#945](https://github.com/audiconnect/audi_connect_ha/pull/945) |
 | [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | [#1203](https://github.com/blakeblackshear/frigate-hass-integration/pull/1203), [#1204](https://github.com/blakeblackshear/frigate-hass-integration/pull/1204) |
 | [cesbron-dev/ha-adguard-clients](https://github.com/cesbron-dev/ha-adguard-clients) | [#5](https://github.com/cesbron-dev/ha-adguard-clients/pull/5), [#6](https://github.com/cesbron-dev/ha-adguard-clients/pull/6) |
@@ -113,15 +116,16 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [FiniteSingularity/obs-composite-blur](https://github.com/FiniteSingularity/obs-composite-blur) | [#155](https://github.com/FiniteSingularity/obs-composite-blur/pull/155), [#156](https://github.com/FiniteSingularity/obs-composite-blur/pull/156) |
 | [FiniteSingularity/obs-retro-effects](https://github.com/FiniteSingularity/obs-retro-effects) | [#86](https://github.com/FiniteSingularity/obs-retro-effects/pull/86), [#87](https://github.com/FiniteSingularity/obs-retro-effects/pull/87) |
 | [FiniteSingularity/obs-stroke-glow-shadow](https://github.com/FiniteSingularity/obs-stroke-glow-shadow) | [#87](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/87), [#88](https://github.com/FiniteSingularity/obs-stroke-glow-shadow/pull/88) |
-| [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) | [#541](https://github.com/Gh61/lovelace-hue-like-light-card/pull/541) |
+| [gickowtf/pixoo-homeassistant](https://github.com/gickowtf/pixoo-homeassistant) | [#171](https://github.com/gickowtf/pixoo-homeassistant/pull/171), [#172](https://github.com/gickowtf/pixoo-homeassistant/pull/172) |
 | [jlvcm/ha-actualbudget](https://github.com/jlvcm/ha-actualbudget) | [#71](https://github.com/jlvcm/ha-actualbudget/pull/71), [#72](https://github.com/jlvcm/ha-actualbudget/pull/72) |
-| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6), [#7](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/7), [#9](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/9) |
+| [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6), [#7](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/7), [#9](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/9), [#10](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/10), [#11](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/11) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
 | [mm98/ha-entity-range-slider](https://github.com/mm98/ha-entity-range-slider) | [#10](https://github.com/mm98/ha-entity-range-slider/pull/10) |
+| [Morganamilo/paru](https://github.com/Morganamilo/paru) | [#1656](https://github.com/Morganamilo/paru/pull/1656) |
 | [Nerivec/zigbee2mqtt-windfront](https://github.com/Nerivec/zigbee2mqtt-windfront) | [#743](https://github.com/Nerivec/zigbee2mqtt-windfront/pull/743) |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | [#6121](https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6121) |
 | [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) | [#398](https://github.com/NicoIIT/ha-ble-adv/pull/398) |
@@ -136,6 +140,8 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [snazzybean/roommind](https://github.com/snazzybean/roommind) | [#713](https://github.com/snazzybean/roommind/pull/713) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
+| [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) | [#265](https://github.com/TECH7Fox/sipcore-hass-integration/pull/265) |
+| [therealMRBK/NextFloor](https://github.com/therealMRBK/NextFloor) | [#488](https://github.com/therealMRBK/NextFloor/pull/488), [#489](https://github.com/therealMRBK/NextFloor/pull/489) |
 | [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) | [#1217](https://github.com/twrecked/hass-aarlo/pull/1217), [#1218](https://github.com/twrecked/hass-aarlo/pull/1218) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
 | [vakhariaheet/backrest-hacs](https://github.com/vakhariaheet/backrest-hacs) | [#6](https://github.com/vakhariaheet/backrest-hacs/pull/6), [#7](https://github.com/vakhariaheet/backrest-hacs/pull/7) |

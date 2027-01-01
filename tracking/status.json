@@ -236,6 +236,40 @@
       "state": "Closed without merge"
     },
     {
+      "repo": "amosyuen/ha-tplink-deco",
+      "number": 708,
+      "state": "Open",
+      "head": "aa367b82db82e3647ab4a452aca88574fa7087df",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
+      "repo": "amosyuen/ha-tplink-deco",
+      "number": 709,
+      "state": "Open",
+      "head": "aff45c1f3eca53c5cf2ee2f42ae2baf32fe802f3",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required",
+        "success"
+      ]
+    },
+    {
       "repo": "Anrolosia/ha-webauthn-mfa",
       "number": 48,
       "state": "Merged",
@@ -1019,14 +1053,38 @@
     {
       "repo": "Gh61/lovelace-hue-like-light-card",
       "number": 541,
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
+    },
+    {
+      "repo": "gickowtf/pixoo-homeassistant",
+      "number": 171,
       "state": "Open",
-      "head": "cd3bfc52e7d6ed83e13c80b2993e418006d21a39",
+      "head": "877b3dd31f170a328c729184aa50f43e344342a2",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
       "draft": false,
-      "reviews": 1,
-      "review_latest": "2026-12-19T15:32:08Z",
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "gickowtf/pixoo-homeassistant",
+      "number": 172,
+      "state": "Open",
+      "head": "345fc8525e519a18a5a5a61c970615e7639e4b11",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
       "changes_requested": 0,
       "ci": [
         "action_required"
@@ -1207,6 +1265,38 @@
       "number": 9,
       "state": "Open",
       "head": "8bc5190e4027d771d9796752c713aadcfa9c6c1e",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "jokinzengotita-ensayo/euoss-ensayo",
+      "number": 10,
+      "state": "Open",
+      "head": "5eeed5089d6436ddc9af73d9a35679a9fc89ab3d",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "no_checks_reported"
+      ]
+    },
+    {
+      "repo": "jokinzengotita-ensayo/euoss-ensayo",
+      "number": 11,
+      "state": "Open",
+      "head": "c41fdebcf8c3048bb911fcd6ab97df9a1a46c6b8",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",
@@ -1558,6 +1648,22 @@
       "state": "Merged",
       "title_languages": [
         "eu"
+      ]
+    },
+    {
+      "repo": "Morganamilo/paru",
+      "number": 1656,
+      "state": "Open",
+      "head": "cd2ce09c8f5c91f71cf5451a496ee339636bc3be",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
       ]
     },
     {
@@ -1977,7 +2083,7 @@
       "head": "75d6164feb4dcf0ec7fd0644a8fcbced5c03f41c",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "unknown",
+      "mergeability": "mergeable",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -2051,6 +2157,54 @@
       ]
     },
     {
+      "repo": "TECH7Fox/sipcore-hass-integration",
+      "number": 265,
+      "state": "Open",
+      "head": "00e99db1323a449aca22176fca8b07a30211d7f1",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "therealMRBK/NextFloor",
+      "number": 488,
+      "state": "Open",
+      "head": "4cf14f3ee256f7ee32be595499249c20f00a7b53",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "success"
+      ]
+    },
+    {
+      "repo": "therealMRBK/NextFloor",
+      "number": 489,
+      "state": "Open",
+      "head": "d31c23601f7718092bf59a8ae57d573f67d9defe",
+      "comments": 1,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "success"
+      ]
+    },
+    {
       "repo": "thomasloven/hass-browser_mod",
       "number": 1447,
       "state": "Merged",
@@ -2085,6 +2239,14 @@
     {
       "repo": "TimSoethout/goodwe-sems-home-assistant",
       "number": 383,
+      "state": "Merged",
+      "title_languages": [
+        "eu"
+      ]
+    },
+    {
+      "repo": "Tom-Bom-badil/home-assistant_ugreen-nas",
+      "number": 318,
       "state": "Merged",
       "title_languages": [
         "eu"
