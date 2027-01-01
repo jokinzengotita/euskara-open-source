@@ -919,7 +919,7 @@
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "no_checks_reported"
       ]
     },
     {
@@ -1296,10 +1296,10 @@
       "repo": "jokinzengotita-ensayo/euoss-ensayo",
       "number": 11,
       "state": "Open",
-      "head": "c41fdebcf8c3048bb911fcd6ab97df9a1a46c6b8",
+      "head": "47190dcfe83f61c413631ba548fa821ffc3c5ca1",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -2161,6 +2161,22 @@
       "number": 265,
       "state": "Open",
       "head": "00e99db1323a449aca22176fca8b07a30211d7f1",
+      "comments": 0,
+      "review_comments": 0,
+      "mergeability": "mergeable",
+      "draft": false,
+      "reviews": 0,
+      "review_latest": "",
+      "changes_requested": 0,
+      "ci": [
+        "action_required"
+      ]
+    },
+    {
+      "repo": "TECH7Fox/sipcore-hass-integration",
+      "number": 266,
+      "state": "Open",
+      "head": "4c2b00dba979669771f16af94e8a9f0d8d3dc67d",
       "comments": 0,
       "review_comments": 0,
       "mergeability": "mergeable",

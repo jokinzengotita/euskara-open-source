@@ -5,9 +5,9 @@ Status snapshot updated on **2027-01-01** using the GitHub API for the explicitl
 | Status | PRs |
 |---|---:|
 | Merged | 125 |
-| Open | 87 |
+| Open | 88 |
 | Closed without merge | 13 |
-| Total | 225 |
+| Total | 226 |
 
 These are GitHub statuses, not a count certified by a third-party program. Merged PRs are not necessarily released yet. Follow the links for live status, scope, reviews and upstream decisions. Historical contributions differ in size and validation coverage.
 
@@ -140,7 +140,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [siku2/hass-dingz](https://github.com/siku2/hass-dingz) | [#103](https://github.com/siku2/hass-dingz/pull/103), [#104](https://github.com/siku2/hass-dingz/pull/104) |
 | [snazzybean/roommind](https://github.com/snazzybean/roommind) | [#713](https://github.com/snazzybean/roommind/pull/713) |
 | [tailgatelabs/ha-kuma-push](https://github.com/tailgatelabs/ha-kuma-push) | [#4](https://github.com/tailgatelabs/ha-kuma-push/pull/4), [#5](https://github.com/tailgatelabs/ha-kuma-push/pull/5) |
-| [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) | [#265](https://github.com/TECH7Fox/sipcore-hass-integration/pull/265) |
+| [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) | [#265](https://github.com/TECH7Fox/sipcore-hass-integration/pull/265), [#266](https://github.com/TECH7Fox/sipcore-hass-integration/pull/266) |
 | [therealMRBK/NextFloor](https://github.com/therealMRBK/NextFloor) | [#488](https://github.com/therealMRBK/NextFloor/pull/488), [#489](https://github.com/therealMRBK/NextFloor/pull/489) |
 | [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) | [#1217](https://github.com/twrecked/hass-aarlo/pull/1217), [#1218](https://github.com/twrecked/hass-aarlo/pull/1218) |
 | [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) | [#374](https://github.com/uvejota/homeassistant-edata/pull/374), [#375](https://github.com/uvejota/homeassistant-edata/pull/375) |
