@@ -1285,18 +1285,9 @@
     {
       "repo": "KartoffelToby/better-thermostat-ui-card",
       "number": 323,
-      "state": "Open",
-      "head": "5cb9d453c5078dbef049245b843aafdcb177d2b5",
-      "comments": 1,
-      "review_comments": 0,
-      "mergeability": "mergeable",
-      "draft": false,
-      "reviews": 1,
-      "review_latest": "2026-12-20T17:53:40Z",
-      "changes_requested": 0,
-      "ci": [
-        "action_required",
-        "success"
+      "state": "Merged",
+      "title_languages": [
+        "eu"
       ]
     },
     {
@@ -1986,7 +1977,7 @@
       "head": "75d6164feb4dcf0ec7fd0644a8fcbced5c03f41c",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",

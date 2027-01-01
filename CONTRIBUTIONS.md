@@ -1,11 +1,11 @@
 # Contribution register
 
-Status snapshot updated on **2026-12-31** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
+Status snapshot updated on **2027-01-01** using the GitHub API for the explicitly tracked PRs of [jokinzengotita](https://github.com/jokinzengotita). This includes earlier localization work collected retrospectively for the initiative, not a claim that the initiative already had this name when those PRs were opened. Unrelated OpenGym development is excluded.
 
 | Status | PRs |
 |---|---:|
-| Merged | 122 |
-| Open | 79 |
+| Merged | 123 |
+| Open | 78 |
 | Closed without merge | 13 |
 | Total | 214 |
 
@@ -54,6 +54,7 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [FuzzyMistborn/YourDAV](https://github.com/FuzzyMistborn/YourDAV) | [#132](https://github.com/FuzzyMistborn/YourDAV/pull/132), [#133](https://github.com/FuzzyMistborn/YourDAV/pull/133) |
 | [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) | [#435](https://github.com/hiall-fyi/tado_ce/pull/435), [#437](https://github.com/hiall-fyi/tado_ce/pull/437) |
 | [jhansche/ha-birdbuddy](https://github.com/jhansche/ha-birdbuddy) | [#123](https://github.com/jhansche/ha-birdbuddy/pull/123), [#124](https://github.com/jhansche/ha-birdbuddy/pull/124) |
+| [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) | [#3136](https://github.com/KartoffelToby/better_thermostat/pull/3136), [#3137](https://github.com/KartoffelToby/better_thermostat/pull/3137) |
 | [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha) | [#534](https://github.com/kvanbiesen/bmw-cardata-ha/pull/534) |
 | [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) | [#1323](https://github.com/leikoilja/ha-google-home/pull/1323) |
@@ -117,7 +118,6 @@ The register retains previously tracked PRs and automatically adds public Basque
 | [jokinzengotita-ensayo/euoss-ensayo](https://github.com/jokinzengotita-ensayo/euoss-ensayo) | [#1](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/1), [#3](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/3), [#4](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/4), [#5](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/5), [#6](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/6), [#7](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/7), [#9](https://github.com/jokinzengotita-ensayo/euoss-ensayo/pull/9) |
 | [JonahKr/power-distribution-card](https://github.com/JonahKr/power-distribution-card) | [#203](https://github.com/JonahKr/power-distribution-card/pull/203), [#204](https://github.com/JonahKr/power-distribution-card/pull/204) |
 | [jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration) | [#1](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/1), [#2](https://github.com/jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration/pull/2) |
-| [KartoffelToby/better-thermostat-ui-card](https://github.com/KartoffelToby/better-thermostat-ui-card) | [#323](https://github.com/KartoffelToby/better-thermostat-ui-card/pull/323) |
 | [kvj/hass_openwrt](https://github.com/kvj/hass_openwrt) | [#54](https://github.com/kvj/hass_openwrt/pull/54), [#55](https://github.com/kvj/hass_openwrt/pull/55) |
 | [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) | [#1512](https://github.com/Mastershort/neonplan3d/pull/1512) |
 | [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) | [#413](https://github.com/MindFreeze/ha-sankey-chart/pull/413), [#414](https://github.com/MindFreeze/ha-sankey-chart/pull/414) |
