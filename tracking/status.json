@@ -335,7 +335,7 @@
       "head": "e459d0911351d99728429b60b95fdbc18e2ab312",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -351,7 +351,7 @@
       "head": "71a67770fc6d1a8d5ab29d207ec113cc5c5d15cd",
       "comments": 0,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
@@ -1655,15 +1655,15 @@
       "number": 1656,
       "state": "Open",
       "head": "cd2ce09c8f5c91f71cf5451a496ee339636bc3be",
-      "comments": 0,
+      "comments": 1,
       "review_comments": 0,
-      "mergeability": "mergeable",
+      "mergeability": "unknown",
       "draft": false,
       "reviews": 0,
       "review_latest": "",
       "changes_requested": 0,
       "ci": [
-        "action_required"
+        "success"
       ]
     },
     {
